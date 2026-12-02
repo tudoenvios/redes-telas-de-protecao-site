@@ -30,7 +30,7 @@ const hash = (value: string) => value.split('').reduce((total, char) => total + 
 export default function LocalLandingPage({ area }: { area: ServiceArea }) {
   const location = area.kind === 'distrito' ? `${area.name}, São Paulo` : area.kind === 'bairro-litoral' ? `${area.name}, ${area.city}` : area.name;
   const canonical = `${ROOT_URL}${getAreaPath(area)}`;
-  const profile = getLocalSeoProfile(area.slug);
+  const profile = area.kind === 'distrito' ? getLocalSeoProfile(area.slug) : undefined;
   const title = profile?.title ?? `Rede de Proteção em ${location} | Janelas e Sacadas`;
   const description = profile?.description ?? `Rede de proteção em ${location} para janelas, sacadas, crianças e pets. Avaliação técnica, instalação sob medida e orçamento rápido pelo WhatsApp.`;
   const relatedAreas = useMemo(() => getRelatedAreas(area), [area]);
