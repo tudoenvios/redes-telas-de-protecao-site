@@ -67,7 +67,7 @@ export default function LocalLandingPage({ area }: { area: ServiceArea }) {
       '@context': 'https://schema.org',
       '@graph': [
         { '@type': 'WebPage', '@id': `${canonical}#pagina`, url: canonical, name: title, description, inLanguage: 'pt-BR', isPartOf: { '@id': `${ROOT_URL}/#website` }, breadcrumb: { '@id': `${canonical}#breadcrumb` } },
-        { '@type': 'Service', '@id': `${canonical}#servico`, name: `Instalação de redes de proteção em ${location}`, serviceType: 'Instalação de redes de proteção para janelas, sacadas e pets', areaServed: { '@type': area.kind === 'bairro-litoral' ? 'Place' : area.kind === 'distrito' ? 'AdministrativeArea' : 'City', name: location }, provider: { '@id': `${ROOT_URL}/#empresa` }, url: canonical },
+        { '@type': 'Service', '@id': `${canonical}#servico`, name: `Instalação de redes de proteção em ${location}`, serviceType: 'Instalação de redes de proteção para janelas, sacadas e pets', areaServed: { '@type': area.kind === 'bairro-litoral' || area.isNeighborhood ? 'Place' : area.kind === 'distrito' ? 'AdministrativeArea' : 'City', name: location }, provider: { '@id': `${ROOT_URL}/#empresa` }, url: canonical },
         { '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`, itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Início', item: `${ROOT_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Áreas atendidas', item: `${ROOT_URL}/areas-atendidas` },
@@ -80,7 +80,7 @@ export default function LocalLandingPage({ area }: { area: ServiceArea }) {
     document.getElementById(schema.id)?.remove();
     document.head.appendChild(schema);
     return () => schema.remove();
-  }, [area.kind, area.name, canonical, description, faq, location, title]);
+  }, [area.kind, area.isNeighborhood, area.name, canonical, description, faq, location, title]);
 
   return (
     <main className="min-h-screen bg-zinc-50 text-zinc-900">
@@ -121,14 +121,14 @@ export default function LocalLandingPage({ area }: { area: ServiceArea }) {
         <section className="border-y border-zinc-200 bg-white py-14">
           <div className="mx-auto grid max-w-6xl gap-8 px-4 lg:grid-cols-[1.1fr_.9fr]">
             <div>
-              <p className="text-sm font-bold uppercase text-sky-700">SEO local verificado</p>
-              <h2 className="mt-2 text-3xl font-bold">Por que criar uma página específica para {area.name}</h2>
+              <p className="text-sm font-bold uppercase text-sky-700">Orientações para seu imóvel</p>
+              <h2 className="mt-2 text-3xl font-bold">O que considerar antes de instalar em {area.name}</h2>
               <p className="mt-4 leading-7 text-zinc-700">{profile.localAngle}</p>
-              <p className="mt-4 leading-7 text-zinc-700"><strong>Intenção de busca:</strong> {profile.intent}</p>
+              <p className="mt-4 leading-7 text-zinc-700"><strong>Soluções para:</strong> {profile.intent}</p>
               <div className="mt-5 flex flex-wrap gap-2">{profile.nearbyAreas.map((nearby) => <span key={nearby} className="rounded-full bg-sky-50 px-3 py-1 text-sm font-semibold text-sky-800">{nearby}</span>)}</div>
             </div>
             <div className="border border-zinc-200 bg-zinc-50 p-6">
-              <h3 className="text-xl font-bold">Sinais que fortalecem esta página</h3>
+              <h3 className="text-xl font-bold">Como orientamos seu atendimento</h3>
               <ul className="mt-5 space-y-3 text-zinc-700">{profile.proofSignals.map((signal) => <li key={signal} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />{signal}</li>)}</ul>
               <div className="mt-6 flex flex-wrap gap-3">{profile.internalLinks.map((link) => <a key={link.href} href={link.href} className="font-semibold text-sky-700 hover:text-sky-900">{link.label}</a>)}</div>
             </div>

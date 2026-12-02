@@ -11,7 +11,7 @@ export default function ServiceAreasPage() {
           Ver ranking de bairros com mais condomínios e edifícios residenciais
         </a>
 
-        <h2 className="mt-10 text-2xl font-bold">Distritos de São Paulo</h2>
+        <h2 className="mt-10 text-2xl font-bold">Distritos e bairros de São Paulo</h2>
         <div className="mt-5 grid gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {districtAreas.map((area) => <a key={area.slug} href={getAreaPath(area)} className="border border-zinc-200 bg-white px-4 py-3 font-medium hover:border-sky-500 hover:text-sky-700">{area.name}</a>)}
         </div>
