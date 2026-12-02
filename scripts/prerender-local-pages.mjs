@@ -1,9 +1,109 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { blogSlugs, coastalNeighborhoods, districtNames, guideSlugs, regionalNames, root, serviceTopicSlugs, slugify } from './generate-sitemap.mjs';
+import { blogSlugs, campaignNeighborhoodNames, coastalNeighborhoods, districtNames, guideSlugs, regionalNames, root, serviceTopicSlugs, slugify } from './generate-sitemap.mjs';
 
 const template = readFileSync('dist/index.html', 'utf8');
 const priorityProfiles = {
+  "vila-clementino": {
+    "title": "Rede de Proteção na Vila Clementino | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Vila Clementino, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Vila Mariana",
+      "Saúde",
+      "Moema"
+    ]
+  },
+  "chacara-santo-antonio": {
+    "title": "Rede de Proteção na Chácara Santo Antônio | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Chácara Santo Antônio, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Santo Amaro",
+      "Brooklin",
+      "Campo Belo"
+    ]
+  },
+  "jardim-america": {
+    "title": "Rede de Proteção no Jardim América | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim América, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Jardim Paulista",
+      "Jardim Europa",
+      "Pinheiros"
+    ]
+  },
+  "jardim-europa": {
+    "title": "Rede de Proteção no Jardim Europa | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim Europa, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Jardim América",
+      "Jardim Paulistano",
+      "Itaim Bibi"
+    ]
+  },
+  "jardim-paulistano": {
+    "title": "Rede de Proteção no Jardim Paulistano | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim Paulistano, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Pinheiros",
+      "Jardim Europa",
+      "Itaim Bibi"
+    ]
+  },
+  "vila-olimpia": {
+    "title": "Rede de Proteção na Vila Olímpia | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Vila Olímpia, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Itaim Bibi",
+      "Moema",
+      "Brooklin"
+    ]
+  },
+  "pompeia": {
+    "title": "Rede de Proteção na Pompeia | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Pompeia, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Perdizes",
+      "Lapa",
+      "Barra Funda"
+    ]
+  },
+  "higienopolis": {
+    "title": "Rede de Proteção em Higienópolis | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção em Higienópolis, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Santa Cecília",
+      "Consolação",
+      "Perdizes"
+    ]
+  },
+  "vila-madalena": {
+    "title": "Rede de Proteção na Vila Madalena | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Vila Madalena, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Pinheiros",
+      "Alto de Pinheiros",
+      "Butantã"
+    ]
+  },
+  "analia-franco": {
+    "title": "Rede de Proteção no Anália Franco | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Anália Franco, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Tatuapé",
+      "Vila Formosa",
+      "Água Rasa"
+    ]
+  },
+  "jardim-sao-paulo": {
+    "title": "Rede de Proteção no Jardim São Paulo | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim São Paulo, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "nearbyAreas": [
+      "Santana",
+      "Tucuruvi",
+      "Mandaqui"
+    ]
+  },
+
   'vila-mariana': {
     title: 'Rede de Proteção na Vila Mariana | Janelas, Sacadas e Gatos',
     description: 'Rede de proteção na Vila Mariana para apartamentos, janelas, sacadas, crianças e gatos. Atendimento local com avaliação técnica e orçamento rápido pelo WhatsApp.',
@@ -62,7 +162,7 @@ const priorityProfiles = {
 };
 const regions = new Set(['ABC Paulista', 'Alphaville', 'Granja Viana']);
 const pages = [
-  ...districtNames.map((name) => ({ name, path: `/distritos/${slugify(name)}`, location: `${name}, São Paulo`, areaType: 'AdministrativeArea' })),
+  ...districtNames.map((name) => ({ name, path: `/distritos/${slugify(name)}`, location: `${name}, São Paulo`, areaType: campaignNeighborhoodNames.includes(name) ? 'Place' : 'AdministrativeArea' })),
   ...regionalNames.map((name) => ({ name, path: `/atendimento/${slugify(name)}`, location: name, areaType: regions.has(name) ? 'AdministrativeArea' : 'City' })),
   ...coastalNeighborhoods.map(({ name, city, citySlug }) => ({ name, path: `/${citySlug}/${slugify(name)}`, location: `${name}, ${city}`, areaType: 'Place' })),
 ];

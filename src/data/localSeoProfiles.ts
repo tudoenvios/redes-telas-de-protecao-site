@@ -11,6 +11,403 @@ export type LocalSeoProfile = {
 };
 
 export const localSeoProfiles: Record<string, LocalSeoProfile> = {
+  "vila-clementino": {
+    "title": "Rede de Proteção na Vila Clementino | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Vila Clementino, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento na Vila Clementino para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Envie fotos das janelas de quartos, cozinhas e áreas de serviço e informe se há basculantes ou persianas.",
+    "intent": "Proteção de janelas, sacadas e demais vãos na Vila Clementino, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Vila Mariana",
+      "Saúde",
+      "Moema"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Vila Clementino",
+      "rede para sacada Vila Clementino",
+      "rede para gatos Vila Clementino"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Vila Mariana",
+        "href": "/distritos/vila-mariana"
+      },
+      {
+        "label": "Rede de proteção – Saúde",
+        "href": "/distritos/saude"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "chacara-santo-antonio": {
+    "title": "Rede de Proteção na Chácara Santo Antônio | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Chácara Santo Antônio, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento na Chácara Santo Antônio para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Em varandas com portas de correr, confira os pontos de fixação e as regras de fachada do condomínio.",
+    "intent": "Proteção de janelas, sacadas e demais vãos na Chácara Santo Antônio, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Santo Amaro",
+      "Brooklin",
+      "Campo Belo"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Chácara Santo Antônio",
+      "rede para sacada Chácara Santo Antônio",
+      "rede para gatos Chácara Santo Antônio"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Santo Amaro",
+        "href": "/distritos/santo-amaro"
+      },
+      {
+        "label": "Rede de proteção – Brooklin",
+        "href": "/distritos/brooklin"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "jardim-america": {
+    "title": "Rede de Proteção no Jardim América | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim América, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento no Jardim América para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Informe a cor de rede aceita pelo condomínio e se há crianças ou animais no imóvel.",
+    "intent": "Proteção de janelas, sacadas e demais vãos no Jardim América, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Jardim Paulista",
+      "Jardim Europa",
+      "Pinheiros"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Jardim América",
+      "rede para sacada Jardim América",
+      "rede para gatos Jardim América"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Jardim Paulista",
+        "href": "/distritos/jardim-paulista"
+      },
+      {
+        "label": "Rede de proteção – Jardim Europa",
+        "href": "/distritos/jardim-europa"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "jardim-europa": {
+    "title": "Rede de Proteção no Jardim Europa | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim Europa, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento no Jardim Europa para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Para janelas de dormitórios, varandas e áreas externas, informe os tipos de abertura e suas dimensões.",
+    "intent": "Proteção de janelas, sacadas e demais vãos no Jardim Europa, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Jardim América",
+      "Jardim Paulistano",
+      "Itaim Bibi"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Jardim Europa",
+      "rede para sacada Jardim Europa",
+      "rede para gatos Jardim Europa"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Jardim América",
+        "href": "/distritos/jardim-america"
+      },
+      {
+        "label": "Rede de proteção – Jardim Paulistano",
+        "href": "/distritos/jardim-paulistano"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "jardim-paulistano": {
+    "title": "Rede de Proteção no Jardim Paulistano | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim Paulistano, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento no Jardim Paulistano para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Em sacadas com guarda-corpo de vidro ou metal, envie fotos do teto, laterais e parte inferior.",
+    "intent": "Proteção de janelas, sacadas e demais vãos no Jardim Paulistano, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Pinheiros",
+      "Jardim Europa",
+      "Itaim Bibi"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Jardim Paulistano",
+      "rede para sacada Jardim Paulistano",
+      "rede para gatos Jardim Paulistano"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Pinheiros",
+        "href": "/distritos/pinheiros"
+      },
+      {
+        "label": "Rede de proteção – Jardim Europa",
+        "href": "/distritos/jardim-europa"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "vila-olimpia": {
+    "title": "Rede de Proteção na Vila Olímpia | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Vila Olímpia, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento na Vila Olímpia para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Para varandas gourmet ou esquadrias amplas, a avaliação considera os vãos, a circulação e as regras do condomínio.",
+    "intent": "Proteção de janelas, sacadas e demais vãos na Vila Olímpia, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Itaim Bibi",
+      "Moema",
+      "Brooklin"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Vila Olímpia",
+      "rede para sacada Vila Olímpia",
+      "rede para gatos Vila Olímpia"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Itaim Bibi",
+        "href": "/distritos/itaim-bibi"
+      },
+      {
+        "label": "Rede de proteção – Moema",
+        "href": "/distritos/moema"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "pompeia": {
+    "title": "Rede de Proteção na Pompeia | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Pompeia, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento na Pompeia para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Se houver várias janelas e sacadas, identifique a quantidade de vãos e as medidas de cada um separadamente.",
+    "intent": "Proteção de janelas, sacadas e demais vãos na Pompeia, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Perdizes",
+      "Lapa",
+      "Barra Funda"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Pompeia",
+      "rede para sacada Pompeia",
+      "rede para gatos Pompeia"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Perdizes",
+        "href": "/distritos/perdizes"
+      },
+      {
+        "label": "Rede de proteção – Lapa",
+        "href": "/distritos/lapa"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "higienopolis": {
+    "title": "Rede de Proteção em Higienópolis | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção em Higienópolis, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento em Higienópolis para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Para janelas altas ou esquadrias diferentes, envie fotos dos batentes e do acesso para planejar a instalação.",
+    "intent": "Proteção de janelas, sacadas e demais vãos em Higienópolis, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Santa Cecília",
+      "Consolação",
+      "Perdizes"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Higienópolis",
+      "rede para sacada Higienópolis",
+      "rede para gatos Higienópolis"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Santa Cecília",
+        "href": "/distritos/santa-cecilia"
+      },
+      {
+        "label": "Rede de proteção – Consolação",
+        "href": "/distritos/consolacao"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "vila-madalena": {
+    "title": "Rede de Proteção na Vila Madalena | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção na Vila Madalena, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento na Vila Madalena para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Para gatos em apartamentos, avalie também janelas de serviço e passagens entre a varanda e os ambientes internos.",
+    "intent": "Proteção de janelas, sacadas e demais vãos na Vila Madalena, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Pinheiros",
+      "Alto de Pinheiros",
+      "Butantã"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Vila Madalena",
+      "rede para sacada Vila Madalena",
+      "rede para gatos Vila Madalena"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Pinheiros",
+        "href": "/distritos/pinheiros"
+      },
+      {
+        "label": "Rede de proteção – Alto de Pinheiros",
+        "href": "/distritos/alto-de-pinheiros"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "analia-franco": {
+    "title": "Rede de Proteção no Anália Franco | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Anália Franco, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento no Anália Franco para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Em varandas com cortinas de vidro, informe como as folhas se movimentam e envie fotos dos pontos de fixação.",
+    "intent": "Proteção de janelas, sacadas e demais vãos no Anália Franco, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Tatuapé",
+      "Vila Formosa",
+      "Água Rasa"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Anália Franco",
+      "rede para sacada Anália Franco",
+      "rede para gatos Anália Franco"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Tatuapé",
+        "href": "/distritos/tatuape"
+      },
+      {
+        "label": "Rede de proteção – Vila Formosa",
+        "href": "/distritos/vila-formosa"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+  "jardim-sao-paulo": {
+    "title": "Rede de Proteção no Jardim São Paulo | Janelas e Sacadas",
+    "description": "Instalação de rede de proteção no Jardim São Paulo, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
+    "intro": "Atendimento no Jardim São Paulo para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
+    "localAngle": "Para janelas, escadas e mezaninos, informe quais aberturas precisam de proteção e se existem crianças ou pets.",
+    "intent": "Proteção de janelas, sacadas e demais vãos no Jardim São Paulo, conforme a necessidade do imóvel.",
+    "nearbyAreas": [
+      "Santana",
+      "Tucuruvi",
+      "Mandaqui"
+    ],
+    "secondaryKeywords": [
+      "rede para janela Jardim São Paulo",
+      "rede para sacada Jardim São Paulo",
+      "rede para gatos Jardim São Paulo"
+    ],
+    "proofSignals": [
+      "Avaliação das fotos e medidas dos vãos",
+      "Orientação sobre malha e pontos de fixação",
+      "Confirmação do atendimento e agendamento pelo WhatsApp"
+    ],
+    "internalLinks": [
+      {
+        "label": "Rede de proteção – Santana",
+        "href": "/distritos/santana"
+      },
+      {
+        "label": "Rede de proteção – Tucuruvi",
+        "href": "/distritos/tucuruvi"
+      },
+      {
+        "label": "Áreas atendidas",
+        "href": "/areas-atendidas"
+      }
+    ]
+  },
+
   'vila-mariana': {
     title: 'Rede de Proteção na Vila Mariana | Janelas, Sacadas e Pets',
     description: 'Rede de proteção na Vila Mariana para janelas, sacadas, apartamentos, crianças e gatos. Atendimento local e orçamento rápido pelo WhatsApp.',

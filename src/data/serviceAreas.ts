@@ -4,6 +4,7 @@ export type ServiceArea = {
   kind: 'distrito' | 'municipio' | 'regiao' | 'bairro-litoral';
   city: string;
   zone: string;
+  isNeighborhood?: boolean;
 };
 
 const slugify = (name: string) =>
@@ -13,6 +14,8 @@ const slugify = (name: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
+
+const campaignNeighborhoodNames = ["Vila Clementino", "Chácara Santo Antônio", "Jardim América", "Jardim Europa", "Jardim Paulistano", "Vila Olímpia", "Pompeia", "Higienópolis", "Vila Madalena", "Anália Franco", "Jardim São Paulo"];
 
 const districtNames = [
   'Água Rasa', 'Alto de Pinheiros', 'Anhanguera', 'Aricanduva', 'Artur Alvim',
@@ -33,14 +36,17 @@ const districtNames = [
   'Vila Andrade', 'Vila Curuçá', 'Vila Formosa', 'Vila Guilherme', 'Vila Jacuí',
   'Vila Leopoldina', 'Vila Maria', 'Vila Mariana', 'Vila Matilde',
   'Vila Medeiros', 'Vila Prudente', 'Vila Sônia',
+  ...campaignNeighborhoodNames,
 ];
 
 const districtZones: Record<string, string[]> = {
   'Centro de São Paulo': [
+    "Higienópolis",
     'Barra Funda', 'Bela Vista', 'Bom Retiro', 'Brás', 'Cambuci', 'Consolação',
     'Liberdade', 'Pari', 'República', 'Santa Cecília', 'Sé',
   ],
   'Zona Leste de São Paulo': [
+    "Anália Franco",
     'Água Rasa', 'Aricanduva', 'Artur Alvim', 'Belém', 'Cangaíba', 'Carrão',
     'Cidade Líder', 'Cidade Tiradentes', 'Ermelino Matarazzo', 'Guaianases',
     'Iguatemi', 'Itaim Paulista', 'Itaquera', 'Jardim Helena', 'José Bonifácio',
@@ -49,17 +55,20 @@ const districtZones: Record<string, string[]> = {
     'Vila Curuçá', 'Vila Formosa', 'Vila Jacuí', 'Vila Matilde', 'Vila Prudente',
   ],
   'Zona Norte de São Paulo': [
+    "Jardim São Paulo",
     'Anhanguera', 'Brasilândia', 'Cachoeirinha', 'Casa Verde', 'Freguesia do Ó',
     'Jaçanã', 'Jaraguá', 'Limão', 'Mandaqui', 'Perus', 'Pirituba', 'Santana',
     'São Domingos', 'Tremembé', 'Tucuruvi', 'Vila Guilherme', 'Vila Maria',
     'Vila Medeiros',
   ],
   'Zona Oeste de São Paulo': [
+    "Jardim América", "Jardim Europa", "Jardim Paulistano", "Vila Olímpia", "Pompeia", "Vila Madalena",
     'Alto de Pinheiros', 'Butantã', 'Itaim Bibi', 'Jaguara', 'Jaguaré',
     'Jardim Paulista', 'Lapa', 'Morumbi', 'Perdizes', 'Pinheiros', 'Raposo Tavares',
     'Rio Pequeno', 'Vila Leopoldina', 'Vila Sônia',
   ],
   'Zona Sul de São Paulo': [
+    "Vila Clementino", "Chácara Santo Antônio",
     'Campo Belo', 'Campo Grande', 'Campo Limpo', 'Capão Redondo', 'Cidade Ademar',
     'Cidade Dutra', 'Cursino', 'Grajaú', 'Ipiranga', 'Jabaquara', 'Jardim Ângela',
     'Jardim São Luís', 'Marsilac', 'Moema', 'Parelheiros', 'Pedreira', 'Sacomã',
@@ -112,6 +121,7 @@ export const districtAreas: ServiceArea[] = districtNames.map((name) => ({
   name,
   slug: slugify(name),
   kind: 'distrito',
+  isNeighborhood: campaignNeighborhoodNames.includes(name),
   city: 'São Paulo',
   zone: zoneByDistrict.get(name) ?? 'São Paulo',
 }));
