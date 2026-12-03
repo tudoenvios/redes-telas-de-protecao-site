@@ -1,0 +1,84 @@
+name: Validacao SEO antes da publicacao
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'src/**'
+      - 'public/**'
+      - 'index.html'
+      - 'package*.json'
+      - '.github/workflows/seo-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Conferir sitemap e HTML gerado
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import { readFileSync, existsSync } from 'node:fs';
+          import { join } from 'node:path';
+          const origin = 'https://www.redestelasdeprotecoes.com.br';
+          const xml = readFileSync('dist/sitemap.xml', 'utf8');
+          const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+          assert(urls.length > 0, 'Sitemap vazio');
+          assert.equal(new Set(urls).size, urls.length, 'URLs repetidas');
+          assert(urls.every(url => url.startsWith(origin + '/')), 'Dominio canonico inconsistente');
+          const slugs = ['vila-clementino','chacara-santo-antonio','jardim-america','jardim-europa','jardim-paulistano','vila-olimpia','pompeia','higienopolis','vila-madalena','analia-franco','jardim-sao-paulo'];
+          const services = ['rede-de-protecao-para-janelas','rede-de-protecao-para-sacadas','rede-de-protecao-para-gatos','rede-de-protecao-para-criancas','rede-de-protecao-para-piscinas','rede-de-protecao-para-escadas','rede-de-protecao-para-galpoes','rede-de-protecao-para-beach-tennis','rede-anti-passaro'];
+          function htmlFor(path) {
+            const file = join('dist', path.replace(/^\//,''), 'index.html');
+            assert(existsSync(file), 'HTML ausente: ' + path);
+            return readFileSync(file, 'utf8');
+          }
+          function checkCanonical(html, expected) {
+            const tags = [...html.matchAll(/<link\b[^>]*\brel=["']canonical["'][^>]*>/gi)];
+            assert.equal(tags.length, 1, 'Quantidade incorreta de canonicals: ' + expected);
+            assert.equal(tags[0][0].match(/\bhref=["']([^"']+)["']/i)?.[1], expected, 'Canonical incorreto');
+          }
+          const titles = new Set();
+          for (const slug of slugs) {
+            const path = '/distritos/' + slug;
+            assert(urls.includes(origin + path), 'Bairro ausente: ' + path);
+            const html = htmlFor(path);
+            checkCanonical(html, origin + path);
+            const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];
+            assert(title && !titles.has(title), 'Titulo vazio ou repetido: ' + path);
+            titles.add(title);
+            const scripts = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+            const nodes = scripts.flatMap(m => { const data = JSON.parse(m[1]); return data['@graph'] ?? [data]; });
+            const service = nodes.find(node => node['@type'] === 'Service');
+            assert.equal(service?.areaServed?.['@type'], 'Place', 'Tipo de area incorreto: ' + path);
+            assert.equal(service?.url, origin + path, 'URL do Service incorreta');
+            if (/<div\b[^>]*id=["']root["'][^>]*>\s*<\/div>/i.test(html)) {
+              console.log('::warning::Conteudo principal depende de JavaScript: ' + path);
+            }
+          }
+          for (const slug of services) {
+            const preferred = origin + '/servicos/' + slug;
+            assert(urls.includes(preferred), 'Servico ausente: ' + slug);
+            assert(!urls.includes(origin + '/' + slug), 'Alias incluido no sitemap: ' + slug);
+            checkCanonical(htmlFor('/servicos/' + slug), preferred);
+            checkCanonical(htmlFor('/' + slug), preferred);
+          }
+          const santosPath = '/santos/pompeia';
+          assert(urls.includes(origin + santosPath), 'Pompeia de Santos ausente');
+          const santos = htmlFor(santosPath);
+          checkCanonical(santos, origin + santosPath);
+          assert(/Santos/i.test(santos.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? ''), 'Perfil de Sao Paulo aplicado a Santos');
+          console.log('SEO OK: ' + urls.length + ' URLs, 11 bairros, 9 aliases e Pompeia de Santos.');
+          NODE
