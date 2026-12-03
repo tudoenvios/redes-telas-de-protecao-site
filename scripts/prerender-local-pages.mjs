@@ -200,7 +200,7 @@ const blogIndexPage = {
 
 for (const page of pages) {
   const canonical = `${root}${page.path}`;
-  const profile = priorityProfiles[slugify(page.name)];
+  const profile = page.path.startsWith('/distritos/') ? priorityProfiles[slugify(page.name)] : undefined;
   const title = profile?.title ?? `Rede de Proteção em ${page.location} | Janelas e Sacadas`;
   const description = profile?.description ?? `Rede de proteção em ${page.location} para janelas, sacadas, crianças e pets. Avaliação técnica, instalação sob medida e orçamento rápido pelo WhatsApp.`;
   const faq = profile ? [
