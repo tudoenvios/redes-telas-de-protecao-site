@@ -22,13 +22,10 @@ jobs:
       - run: npm run build
       - name: Validar perfis e links internos
         run: |
-          node --input-type=module <<'NODE'
+          node --experimental-strip-types --input-type=module <<'NODE'
           import assert from 'node:assert/strict';
           import { readFileSync, existsSync } from 'node:fs';
-          import ts from 'typescript';
-          const source = readFileSync('src/data/localSeoProfiles.ts', 'utf8');
-          const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
-          const { localSeoProfiles: profiles } = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
+          const { localSeoProfiles: profiles } = await import('./src/data/localSeoProfiles.ts');
           const slugs = ['vila-clementino','chacara-santo-antonio','jardim-america','jardim-europa','jardim-paulistano','vila-olimpia','pompeia','higienopolis','vila-madalena','analia-franco','jardim-sao-paulo','vila-mariana','moema','jardim-paulista','santana','tatuape','mooca','ipiranga','saude','perdizes','pinheiros'];
           const xml = readFileSync('dist/sitemap.xml', 'utf8');
           const urls = new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]));
