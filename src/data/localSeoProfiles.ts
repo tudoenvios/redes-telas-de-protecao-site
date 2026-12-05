@@ -14,8 +14,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "vila-clementino": {
     "title": "Rede de Proteção na Vila Clementino | Janelas e Sacadas",
     "description": "Instalação de rede de proteção na Vila Clementino, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento na Vila Clementino para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Envie fotos das janelas de quartos, cozinhas e áreas de serviço e informe se há basculantes ou persianas.",
+    "intro": "Para proteger janelas de quartos, cozinhas e áreas de serviço na Vila Clementino, comece identificando como cada esquadria abre. A avaliação considera também a circulação de pessoas e animais no imóvel.",
+    "localAngle": "Em janelas basculantes ou maxim-ar, fotografe a abertura nas posições fechada e aberta, pelo lado interno. Informe se existem persianas, móveis junto ao vão ou telas mosquiteiras; a rede não deve interferir no uso da janela.",
     "intent": "Proteção de janelas, sacadas e demais vãos na Vila Clementino, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Vila Mariana",
@@ -50,8 +50,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "chacara-santo-antonio": {
     "title": "Rede de Proteção na Chácara Santo Antônio | Janelas e Sacadas",
     "description": "Instalação de rede de proteção na Chácara Santo Antônio, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento na Chácara Santo Antônio para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Em varandas com portas de correr, confira os pontos de fixação e as regras de fachada do condomínio.",
+    "intro": "Na Chácara Santo Antônio, quem deseja proteger uma varanda ou sacada com envidraçamento pode solicitar uma avaliação conjunta dos vãos e das partes móveis.",
+    "localAngle": "Informe se a cortina de vidro recolhe para um dos lados, onde fica o guarda-corpo e se há acesso a áreas externas. Confirme com a administração do condomínio as condições de fachada e de acesso da equipe.",
     "intent": "Proteção de janelas, sacadas e demais vãos na Chácara Santo Antônio, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Santo Amaro",
@@ -86,8 +86,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "jardim-america": {
     "title": "Rede de Proteção no Jardim América | Janelas e Sacadas",
     "description": "Instalação de rede de proteção no Jardim América, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento no Jardim América para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Informe a cor de rede aceita pelo condomínio e se há crianças ou animais no imóvel.",
+    "intro": "Para solicitar rede de proteção no Jardim América, informe se o imóvel é uma casa, apartamento ou cobertura e quais aberturas precisam de avaliação.",
+    "localAngle": "Em janelas com acabamentos especiais, envie uma foto do contorno completo e indique a cor autorizada pelo condomínio, se houver. A avaliação deve considerar a base de fixação e o acabamento, não apenas a cor da rede.",
     "intent": "Proteção de janelas, sacadas e demais vãos no Jardim América, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Jardim Paulista",
@@ -122,8 +122,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "jardim-europa": {
     "title": "Rede de Proteção no Jardim Europa | Janelas e Sacadas",
     "description": "Instalação de rede de proteção no Jardim Europa, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento no Jardim Europa para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Para janelas de dormitórios, varandas e áreas externas, informe os tipos de abertura e suas dimensões.",
+    "intro": "No Jardim Europa, a avaliação pode reunir janelas de dormitórios e acessos a varandas ou áreas externas no mesmo orçamento, com cada abertura identificada separadamente.",
+    "localAngle": "Numere os vãos nas fotos e informe largura e altura aproximadas, sem se expor ao risco de queda. Se houver um jardim ou terraço com acesso de pets, descreva os possíveis caminhos de fuga para avaliar o fechamento.",
     "intent": "Proteção de janelas, sacadas e demais vãos no Jardim Europa, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Jardim América",
@@ -158,8 +158,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "jardim-paulistano": {
     "title": "Rede de Proteção no Jardim Paulistano | Janelas e Sacadas",
     "description": "Instalação de rede de proteção no Jardim Paulistano, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento no Jardim Paulistano para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Em sacadas com guarda-corpo de vidro ou metal, envie fotos do teto, laterais e parte inferior.",
+    "intro": "Para redes de proteção no Jardim Paulistano, descreva o uso da varanda ou janela e as limitações de acesso ao imóvel antes de solicitar orçamento.",
+    "localAngle": "Se a varanda tiver jardineiras, móveis ou equipamentos encostados no guarda-corpo, indique esses obstáculos nas fotos. Consulte as regras de fachada e os horários de serviço; a instalação depende das condições de fixação verificadas.",
     "intent": "Proteção de janelas, sacadas e demais vãos no Jardim Paulistano, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Pinheiros",
@@ -194,8 +194,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "vila-olimpia": {
     "title": "Rede de Proteção na Vila Olímpia | Janelas e Sacadas",
     "description": "Instalação de rede de proteção na Vila Olímpia, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento na Vila Olímpia para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Para varandas gourmet ou esquadrias amplas, a avaliação considera os vãos, a circulação e as regras do condomínio.",
+    "intro": "Na Vila Olímpia, o pedido de orçamento para apartamentos pode começar com um levantamento das aberturas a proteger, inclusive as que ficam atrás de móveis ou cortinas.",
+    "localAngle": "Em sacadas com porta de correr ou vidro retrátil, mostre os trilhos e o espaço que as folhas ocupam quando abertas. Informe também se a portaria exige cadastro ou autorização antecipada para o atendimento.",
     "intent": "Proteção de janelas, sacadas e demais vãos na Vila Olímpia, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Itaim Bibi",
@@ -230,8 +230,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "pompeia": {
     "title": "Rede de Proteção na Pompeia | Janelas e Sacadas",
     "description": "Instalação de rede de proteção na Pompeia, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento na Pompeia para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Se houver várias janelas e sacadas, identifique a quantidade de vãos e as medidas de cada um separadamente.",
+    "intro": "Na Pompeia, São Paulo, a avaliação de redes em janelas e sacadas deve considerar também as condições de uma eventual instalação anterior.",
+    "localAngle": "Se já existe rede instalada, fotografe os ganchos e o contorno pelo interior, sem puxar ou testar a rede com peso. Informe se há pontos soltos, cortes ou mudança no acabamento; a reutilização de fixações depende de avaliação técnica.",
     "intent": "Proteção de janelas, sacadas e demais vãos na Pompeia, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Perdizes",
@@ -266,8 +266,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "higienopolis": {
     "title": "Rede de Proteção em Higienópolis | Janelas e Sacadas",
     "description": "Instalação de rede de proteção em Higienópolis, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento em Higienópolis para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Para janelas altas ou esquadrias diferentes, envie fotos dos batentes e do acesso para planejar a instalação.",
+    "intro": "Em Higienópolis, o planejamento da rede pode envolver esquadrias de formatos e materiais diferentes dentro do mesmo apartamento.",
+    "localAngle": "Fotografe o contorno das janelas, inclusive eventuais molduras, grades e venezianas. Em imóveis com exigências de preservação de fachada, consulte a administração antes de definir o acabamento ou os pontos de fixação.",
     "intent": "Proteção de janelas, sacadas e demais vãos em Higienópolis, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Santa Cecília",
@@ -302,8 +302,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "vila-madalena": {
     "title": "Rede de Proteção na Vila Madalena | Janelas e Sacadas",
     "description": "Instalação de rede de proteção na Vila Madalena, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento na Vila Madalena para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Para gatos em apartamentos, avalie também janelas de serviço e passagens entre a varanda e os ambientes internos.",
+    "intro": "Na Vila Madalena, a avaliação pode abranger varandas, janelas e terraços acessados por gatos ou outros animais domésticos.",
+    "localAngle": "Verifique, do lado seguro, se há espaços laterais, passagens próximas a jardineiras ou acesso por móveis. Não conte somente com a altura do guarda-corpo; descreva todo o percurso que o animal consegue alcançar.",
     "intent": "Proteção de janelas, sacadas e demais vãos na Vila Madalena, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Pinheiros",
@@ -338,8 +338,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "analia-franco": {
     "title": "Rede de Proteção no Anália Franco | Janelas e Sacadas",
     "description": "Instalação de rede de proteção no Anália Franco, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento no Anália Franco para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Em varandas com cortinas de vidro, informe como as folhas se movimentam e envie fotos dos pontos de fixação.",
+    "intro": "Para proteção de sacadas e janelas no Anália Franco, informe quais áreas são usadas por crianças ou pets e se a varanda tem fechamento de vidro.",
+    "localAngle": "Em varandas amplas, envie fotos das extremidades e das mudanças de direção, além de medidas aproximadas de cada trecho. Se houver cortina de vidro, mostre também a área de recolhimento das folhas, sempre do lado interno.",
     "intent": "Proteção de janelas, sacadas e demais vãos no Anália Franco, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Tatuapé",
@@ -374,8 +374,8 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   "jardim-sao-paulo": {
     "title": "Rede de Proteção no Jardim São Paulo | Janelas e Sacadas",
     "description": "Instalação de rede de proteção no Jardim São Paulo, São Paulo, para janelas, sacadas, crianças e pets. Solicite avaliação e orçamento pelo WhatsApp.",
-    "intro": "Atendimento no Jardim São Paulo para instalação sob medida de redes de proteção em apartamentos, condomínios e casas. Envie fotos e medidas para uma avaliação inicial.",
-    "localAngle": "Para janelas, escadas e mezaninos, informe quais aberturas precisam de proteção e se existem crianças ou pets.",
+    "intro": "No Jardim São Paulo, um orçamento para proteção residencial pode incluir janelas, sacadas e pontos internos, como escadas e mezaninos, conforme as características do imóvel.",
+    "localAngle": "Se o pedido envolver mais de um pavimento, identifique em qual andar fica cada abertura e informe se o acesso da equipe exige cuidados especiais. Não meça vãos por fora nem suba em móveis para fotografar.",
     "intent": "Proteção de janelas, sacadas e demais vãos no Jardim São Paulo, conforme a necessidade do imóvel.",
     "nearbyAreas": [
       "Santana",
@@ -411,12 +411,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   'vila-mariana': {
     title: 'Rede de Proteção na Vila Mariana | Janelas, Sacadas e Pets',
     description: 'Rede de proteção na Vila Mariana para janelas, sacadas, apartamentos, crianças e gatos. Atendimento local e orçamento rápido pelo WhatsApp.',
-    intro: 'Na Vila Mariana, a procura costuma vir de apartamentos familiares, janelas de quartos, varandas e imóveis próximos a Saúde, Paraíso, Aclimação e Chácara Klabin.',
-    localAngle: 'Página prioritária para destacar segurança infantil, proteção para pets e instalação limpa em apartamentos e condomínios.',
+    intro: "Atendemos na Vila Mariana para avaliar redes em janelas de quartos, varandas e demais aberturas de apartamentos e casas.",
+    localAngle: "Informe quais vãos são acessados por crianças ou pets, as medidas aproximadas e as regras do condomínio. Envie fotos pelo lado interno para ajudar na avaliação.",
     intent: 'Famílias em apartamentos buscando proteção para janelas, quartos, sacadas e áreas com pets.',
     nearbyAreas: ['Saúde', 'Paraíso', 'Aclimação', 'Chácara Klabin'],
     secondaryKeywords: ['rede para janela Vila Mariana', 'rede para sacada Vila Mariana', 'instalação de rede de proteção Vila Mariana'],
-    proofSignals: ['Fotos de janelas e sacadas protegidas', 'Orientação por WhatsApp com fotos e medidas', 'Confirmação de atendimento na região'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção na Saúde', href: '/distritos/saude' },
       { label: 'Rede de proteção no Ipiranga', href: '/distritos/ipiranga' },
@@ -426,12 +426,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   moema: {
     title: 'Rede de Proteção em Moema | Sacadas, Janelas e Gatos',
     description: 'Instalação de rede de proteção em Moema para sacadas, janelas, apartamentos, crianças e pets. Solicite orçamento pelo WhatsApp.',
-    intro: 'Em Moema, a página deve falar com moradores de apartamentos e condomínios que procuram acabamento discreto, segurança e atendimento organizado.',
-    localAngle: 'Boa página para reforçar acabamento, garantia, avaliação por fotos e proteção para sacadas de apartamentos.',
+    intro: "Em Moema, solicite avaliação de redes para janelas e sacadas de apartamentos, considerando a finalidade da proteção e o acabamento permitido no imóvel.",
+    localAngle: "Informe a cor aceita pelo condomínio, se há envidraçamento e se existem restrições de acesso para a equipe. A solução depende da avaliação do vão e da estrutura.",
     intent: 'Apartamentos de padrão médio e alto, sacadas, telas para pets e proteção para crianças.',
     nearbyAreas: ['Ibirapuera', 'Campo Belo', 'Vila Olímpia', 'Indianópolis'],
     secondaryKeywords: ['rede de proteção para sacada Moema', 'rede para gatos Moema', 'rede de proteção apartamento Moema'],
-    proofSignals: ['Fotos com acabamento discreto', 'Orientação sobre malha e cor', 'Confirmação de atendimento em condomínios'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção em Campo Belo', href: '/distritos/campo-belo' },
       { label: 'Rede de proteção no Itaim Bibi', href: '/distritos/itaim-bibi' },
@@ -441,12 +441,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   'jardim-paulista': {
     title: 'Rede de Proteção no Jardim Paulista | Janelas e Sacadas',
     description: 'Rede de proteção no Jardim Paulista e Jardins para janelas, sacadas, crianças e pets. Atendimento com orçamento rápido pelo WhatsApp.',
-    intro: 'No Jardim Paulista, o conteúdo precisa combinar segurança, acabamento e facilidade para pedir orçamento em prédios centrais.',
-    localAngle: 'Foco em apartamentos, janelas, sacadas, pets e moradores que buscam atendimento rápido nos Jardins.',
+    intro: "No Jardim Paulista, a avaliação de redes para apartamentos pode incluir janelas, varandas e espaços acessados por crianças ou animais.",
+    localAngle: "Separe fotos de cada abertura e consulte as condições de fachada do condomínio antes de definir cor, malha e acabamento.",
     intent: 'Moradores buscando proteção para janelas, sacadas e pets em prédios centrais.',
     nearbyAreas: ['Jardins', 'Bela Vista', 'Consolação', 'Itaim Bibi'],
     secondaryKeywords: ['rede para janela Jardim Paulista', 'rede para sacada Jardim Paulista', 'rede de proteção Jardins'],
-    proofSignals: ['Fotos de instalação em janela', 'Bairros próximos confirmados', 'Orientação sobre orçamento por WhatsApp'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção na Bela Vista', href: '/distritos/bela-vista' },
       { label: 'Rede de proteção na Consolação', href: '/distritos/consolacao' },
@@ -456,12 +456,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   santana: {
     title: 'Rede de Proteção em Santana | Zona Norte de São Paulo',
     description: 'Rede de proteção em Santana para janelas, sacadas, apartamentos, crianças e gatos. Atendimento na Zona Norte e orçamento por WhatsApp.',
-    intro: 'Santana é uma página âncora para a Zona Norte, com buscas de instalação próxima, orçamento rápido e atendimento em condomínios.',
-    localAngle: 'Destacar atendimento local na Zona Norte e conexão com Casa Verde, Mandaqui, Tremembé e Vila Guilherme.',
+    intro: "Em Santana, atendemos pedidos de redes para janelas, sacadas e outros vãos residenciais mediante confirmação de endereço e agenda.",
+    localAngle: "Descreva o imóvel e a quantidade de aberturas. Se houver rede antiga, indique seu estado para orientar a avaliação da necessidade de substituição.",
     intent: 'Famílias da Zona Norte procurando instalador próximo para janelas, sacadas e pets.',
     nearbyAreas: ['Casa Verde', 'Mandaqui', 'Tremembé', 'Vila Guilherme'],
     secondaryKeywords: ['rede para sacada Santana', 'rede para janela Santana', 'instalador de rede de proteção Santana'],
-    proofSignals: ['Fotos de sacadas e janelas', 'Bairros vizinhos atendidos', 'CTA específico para Zona Norte'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção em Casa Verde', href: '/distritos/casa-verde' },
       { label: 'Rede de proteção no Mandaqui', href: '/distritos/mandaqui' },
@@ -471,12 +471,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   tatuape: {
     title: 'Rede de Proteção no Tatuapé | Zona Leste',
     description: 'Instalação de rede de proteção no Tatuapé para sacadas, janelas, apartamentos, gatos e crianças. Peça orçamento pelo WhatsApp.',
-    intro: 'O Tatuapé funciona como página forte para a Zona Leste, com foco em apartamentos familiares, sacadas e proteção para pets.',
-    localAngle: 'Página âncora para Zona Leste com links para Mooca, Vila Formosa, Carrão e Penha.',
+    intro: "No Tatuapé, a avaliação pode incluir janelas de quartos, áreas de serviço e varandas, com atenção a crianças e pets.",
+    localAngle: "Em sacadas envidraçadas, informe a posição do guarda-corpo e o sentido de abertura das folhas de vidro. Envie fotos de cada extremidade pelo lado interno.",
     intent: 'Apartamentos familiares, sacadas e proteção para gatos na Zona Leste.',
     nearbyAreas: ['Mooca', 'Vila Formosa', 'Carrão', 'Penha'],
     secondaryKeywords: ['rede de proteção zona leste', 'rede para sacada Tatuapé', 'rede para gatos Tatuapé'],
-    proofSignals: ['Foto real em apartamento', 'Confirmação de atendimento', 'FAQ sobre prazo e orçamento'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção na Mooca', href: '/distritos/mooca' },
       { label: 'Rede de proteção na Vila Formosa', href: '/distritos/vila-formosa' },
@@ -486,12 +486,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   mooca: {
     title: 'Rede de Proteção na Mooca | Janelas, Sacadas e Pets',
     description: 'Rede de proteção na Mooca para janelas, sacadas, apartamentos, crianças e gatos. Orçamento rápido pelo WhatsApp.',
-    intro: 'Na Mooca, a busca costuma vir de famílias e tutores de pets que querem proteger janelas, varandas e apartamentos.',
-    localAngle: 'Linguagem direta, reforçando segurança para crianças, gatos e imóveis próximos ao Tatuapé e Ipiranga.',
+    intro: "Na Mooca, solicite avaliação de redes de proteção para janelas, varandas e demais vãos que crianças ou animais possam acessar.",
+    localAngle: "Informe se existem grades, persianas ou equipamentos junto à janela e se a rede precisa ser compatível com o funcionamento da esquadria.",
     intent: 'Famílias e tutores de pets buscando proteção para janelas e varandas.',
     nearbyAreas: ['Tatuapé', 'Belenzinho', 'Ipiranga', 'Vila Prudente'],
     secondaryKeywords: ['rede para janela Mooca', 'rede para gatos Mooca', 'rede para sacada Mooca'],
-    proofSignals: ['Foto real', 'Atendimento em prédios', 'Bairros próximos mencionados'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção no Tatuapé', href: '/distritos/tatuape' },
       { label: 'Rede de proteção no Ipiranga', href: '/distritos/ipiranga' },
@@ -501,12 +501,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   ipiranga: {
     title: 'Rede de Proteção no Ipiranga | Apartamentos e Sacadas',
     description: 'Rede de proteção no Ipiranga para janelas, sacadas, apartamentos, crianças e pets. Solicite avaliação pelo WhatsApp.',
-    intro: 'No Ipiranga, a página conecta Zona Sul e Sudeste, com foco em segurança, sacadas e orçamento fácil por WhatsApp.',
-    localAngle: 'Boa página para conectar Vila Mariana, Saúde, Sacomã e Vila Prudente.',
+    intro: "No Ipiranga, a avaliação pode reunir janelas e sacadas do apartamento em um único pedido, com as medidas de cada abertura.",
+    localAngle: "Informe o tipo de imóvel e se há áreas internas com desníveis ou vãos abertos que também precisem ser avaliados.",
     intent: 'Redes para janelas, sacadas e apartamentos familiares.',
     nearbyAreas: ['Saúde', 'Vila Mariana', 'Sacomã', 'Vila Prudente'],
     secondaryKeywords: ['rede para janela Ipiranga', 'rede para sacada Ipiranga', 'instalação de rede Ipiranga'],
-    proofSignals: ['Bairros próximos confirmados', 'Foto real', 'Perguntas sobre medição e instalação'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção na Vila Mariana', href: '/distritos/vila-mariana' },
       { label: 'Rede de proteção na Saúde', href: '/distritos/saude' },
@@ -516,12 +516,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   saude: {
     title: 'Rede de Proteção na Saúde | Janelas, Sacadas e Gatos',
     description: 'Rede de proteção na Saúde para janelas, sacadas, apartamentos, crianças e gatos. Atendimento local e orçamento por WhatsApp.',
-    intro: 'Na Saúde, a página captura buscas próximas da Vila Mariana, Praça da Árvore, Jabaquara e Ipiranga.',
-    localAngle: 'Foco em apartamentos, segurança para crianças e animais e contato rápido por WhatsApp.',
+    intro: "Na Saúde, solicite orientação para redes em apartamentos e casas, incluindo aberturas de cozinhas, quartos e áreas de serviço.",
+    localAngle: "Mostre nas fotos as partes móveis e os pontos de acesso. Avise se o imóvel tem crianças ou animais de pequeno porte para orientar a escolha da malha.",
     intent: 'Moradores de apartamentos buscando segurança para crianças e animais.',
     nearbyAreas: ['Vila Mariana', 'Praça da Árvore', 'Jabaquara', 'Ipiranga'],
     secondaryKeywords: ['rede para janela Saúde', 'rede para sacada Saúde', 'rede de proteção para gatos Saúde'],
-    proofSignals: ['Atendimento por região', 'Foto real', 'CTA para orçamento rápido'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção na Vila Mariana', href: '/distritos/vila-mariana' },
       { label: 'Rede de proteção no Jabaquara', href: '/distritos/jabaquara' },
@@ -531,12 +531,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   perdizes: {
     title: 'Rede de Proteção em Perdizes | Zona Oeste',
     description: 'Rede de proteção em Perdizes para sacadas, janelas, apartamentos, gatos e crianças. Orçamento rápido pelo WhatsApp.',
-    intro: 'Perdizes é página estratégica para a Zona Oeste, especialmente para apartamentos, famílias, pets e sacadas.',
-    localAngle: 'Destacar acabamento, segurança em condomínios e conexão com Pompeia, Água Branca, Barra Funda e Pacaembu.',
+    intro: "Em Perdizes, a avaliação de redes para varandas e janelas considera o tipo de abertura, o uso do ambiente e o acabamento solicitado.",
+    localAngle: "Informe se o condomínio define um padrão de cor ou fachada e se existem floreiras ou mobiliário próximos ao guarda-corpo.",
     intent: 'Apartamentos, famílias, pets e sacadas na Zona Oeste.',
     nearbyAreas: ['Pompeia', 'Água Branca', 'Barra Funda', 'Pacaembu'],
     secondaryKeywords: ['rede para sacada Perdizes', 'rede para janela Perdizes', 'rede para gatos Perdizes'],
-    proofSignals: ['Foto real', 'Bairros vizinhos', 'Materiais e garantia explicados'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção na Lapa', href: '/distritos/lapa' },
       { label: 'Rede de proteção em Pinheiros', href: '/distritos/pinheiros' },
@@ -546,12 +546,12 @@ export const localSeoProfiles: Record<string, LocalSeoProfile> = {
   pinheiros: {
     title: 'Rede de Proteção em Pinheiros | Sacadas, Janelas e Pets',
     description: 'Rede de proteção em Pinheiros para janelas, sacadas, apartamentos, gatos e crianças. Atendimento local pelo WhatsApp.',
-    intro: 'Em Pinheiros, o conteúdo deve destacar acabamento, proteção para pets e atendimento em bairros próximos como Vila Madalena e Alto de Pinheiros.',
-    localAngle: 'Boa página para buscas de redes discretas, seguras e com orçamento ágil em prédios residenciais.',
+    intro: "Em Pinheiros, solicite avaliação para redes em janelas, sacadas e áreas acessadas por pets, com atenção ao acabamento e à estrutura do imóvel.",
+    localAngle: "Envie fotos dos contornos e das possíveis frestas, especialmente quando houver vidro retrátil, grades ou espaços laterais. A solução é definida após avaliar as condições de instalação.",
     intent: 'Moradores de prédios buscando redes discretas, seguras e atendimento por WhatsApp.',
     nearbyAreas: ['Vila Madalena', 'Alto de Pinheiros', 'Jardins', 'Butantã'],
     secondaryKeywords: ['rede para janela Pinheiros', 'rede para sacada Pinheiros', 'rede para gatos Pinheiros'],
-    proofSignals: ['Foto real com acabamento', 'Regiões próximas', 'FAQ sobre sacadas'],
+    proofSignals: ['Avaliação inicial das fotos e medidas', 'Orientação sobre malha e condições de fixação', 'Confirmação de endereço e agendamento pelo WhatsApp'],
     internalLinks: [
       { label: 'Rede de proteção em Alto de Pinheiros', href: '/distritos/alto-de-pinheiros' },
       { label: 'Rede de proteção no Butantã', href: '/distritos/butanta' },
