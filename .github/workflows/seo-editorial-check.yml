@@ -1,0 +1,73 @@
+name: Revisao editorial e acesso publico SEO
+
+on:
+  push:
+    branches: ['seo/conteudo-local-20261204']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Validar perfis e links internos
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import { readFileSync, existsSync } from 'node:fs';
+          import ts from 'typescript';
+          const source = readFileSync('src/data/localSeoProfiles.ts', 'utf8');
+          const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+          const { localSeoProfiles: profiles } = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
+          const slugs = ['vila-clementino','chacara-santo-antonio','jardim-america','jardim-europa','jardim-paulistano','vila-olimpia','pompeia','higienopolis','vila-madalena','analia-franco','jardim-sao-paulo','vila-mariana','moema','jardim-paulista','santana','tatuape','mooca','ipiranga','saude','perdizes','pinheiros'];
+          const xml = readFileSync('dist/sitemap.xml', 'utf8');
+          const urls = new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]));
+          const origin = 'https://www.redestelasdeprotecoes.com.br';
+          const intros = new Set(), angles = new Set();
+          let links = 0;
+          for (const slug of slugs) {
+            const p = profiles[slug];
+            assert(p && p.intro && p.localAngle, 'Perfil incompleto: ' + slug);
+            intros.add(p.intro); angles.add(p.localAngle);
+            assert(urls.has(origin + '/distritos/' + slug), 'Bairro ausente: ' + slug);
+            assert(existsSync('dist/distritos/' + slug + '/index.html'), 'HTML ausente: ' + slug);
+            for (const link of p.internalLinks) {
+              assert(urls.has(origin + link.href), 'Link fora do sitemap: ' + link.href);
+              links++;
+            }
+          }
+          assert.equal(intros.size, slugs.length);
+          assert.equal(angles.size, slugs.length);
+          assert.equal(links, 63);
+          console.log('SEO editorial OK: 21 perfis e 63 links.');
+          NODE
+  acesso-publico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Diagnosticar DNS e HTTP sem publicar
+        shell: bash
+        run: |
+          for host in www.redestelasdeprotecoes.com.br redestelasdeprotecoes.com.br; do
+            echo "=== DNS $host ==="
+            getent ahosts "$host" || true
+          done
+          for url in https://www.redestelasdeprotecoes.com.br/ https://redestelasdeprotecoes.com.br/ http://redestelasdeprotecoes.com.br/ https://www.redestelasdeprotecoes.com.br/robots.txt https://www.redestelasdeprotecoes.com.br/sitemap.xml $(printf 'https://www.redestelasdeprotecoes.com.br/distritos/%s\n' vila-clementino chacara-santo-antonio jardim-america jardim-europa jardim-paulistano vila-olimpia pompeia higienopolis vila-madalena analia-franco jardim-sao-paulo); do
+            echo "=== $url ==="
+            rm -f /tmp/seo-body
+            curl --silent --show-error --location --max-redirs 5 --connect-timeout 5 --max-time 15 --output /tmp/seo-body --write-out 'HTTP=%{http_code} TLS=%{ssl_verify_result} URL=%{url_effective} bytes=%{size_download}\n' "$url" || echo 'Falha de transporte: nenhum HTTP confirmado'
+            if [ -s /tmp/seo-body ]; then
+              grep -ioE '<title>[^<]*</title>|<link[^>]*rel="canonical"[^>]*>|<div[^>]*id="root"[^>]*></div>' /tmp/seo-body | head -5 || true
+              case "$url" in */robots.txt) head -30 /tmp/seo-body;; */sitemap.xml) grep -o '<loc>' /tmp/seo-body | wc -l;; esac
+            fi
+          done
