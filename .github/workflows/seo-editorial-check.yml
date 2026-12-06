@@ -68,3 +68,44 @@ jobs:
               case "$url" in */robots.txt) head -30 /tmp/seo-body;; */sitemap.xml) grep -o '<loc>' /tmp/seo-body | wc -l;; esac
             fi
           done
+
+      - name: Comparar hosts, sitemap e rotas inexistentes
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, re, json, urllib.request, urllib.error, xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.canon=[]; self.h1=0; self.schema=0; self.links=0
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  if tag=='link' and 'canonical' in (a.get('rel') or '').split(): self.canon.append(a.get('href'))
+                  if tag=='h1': self.h1+=1
+                  if tag=='script' and a.get('type')=='application/ld+json': self.schema+=1
+                  if tag=='a' and a.get('href'): self.links+=1
+          def get(url):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'RedeProtecao-SEO-Audit/1.0'}),timeout=12) as r:
+                      return r.status,r.geturl(),r.read(3000000)
+              except urllib.error.HTTPError as e: return e.code,e.geturl(),e.read(3000000)
+              except Exception as e: print('TRANSPORT',url,str(e)); return None,url,b''
+          slugs='vila-clementino chacara-santo-antonio jardim-america jardim-europa jardim-paulistano vila-olimpia pompeia higienopolis vila-madalena analia-franco jardim-sao-paulo'.split()
+          for host in ['www.redestelasdeprotecoes.com.br','redestelasdeprotecoes.com.br']:
+              origin='https://'+host
+              code,final,body=get(origin+'/sitemap.xml')
+              paths=set()
+              try:
+                  from urllib.parse import urlsplit
+                  urls=[e.text for e in ET.fromstring(body).iter() if e.tag.split('}')[-1]=='loc' and e.text]
+                  paths={urlsplit(u).path.rstrip('/') for u in urls}
+                  print('SITEMAP',host,code,'total',len(urls),'unique',len(set(urls)),'hosts',sorted({urlsplit(u).netloc for u in urls}),'missing', [s for s in slugs if '/distritos/'+s not in paths])
+              except Exception as e: print('SITEMAP_ERROR',host,code,str(e))
+              base=None
+              for path in ['/', '/distritos/pinheiros', '/distritos/seo-audit-rota-inexistente-20261206']+['/distritos/'+s for s in slugs]:
+                  code,final,body=get(origin+path)
+                  digest=hashlib.sha256(body).hexdigest() if body else None
+                  if path=='/': base=digest
+                  p=Page(); p.feed(body.decode('utf-8','replace'))
+                  print('PAGE',json.dumps({'host':host,'path':path,'status':code,'final':final,'sha256':digest,'same_home':bool(base and digest==base),'canonical':p.canon,'h1':p.h1,'jsonld_blocks':p.schema,'links':p.links},ensure_ascii=False))
+          PY
