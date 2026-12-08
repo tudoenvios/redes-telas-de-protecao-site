@@ -134,3 +134,31 @@ jobs:
                   h=b.decode('utf-8','replace')
                   print('ORIGIN_PATH',json.dumps({'root':root,'path':path,**info,'canonical':re.findall(r'<link[^>]*rel="canonical"[^>]*>',h,re.I)[:2],'loc_count':h.count('<loc>')},ensure_ascii=False))
           PY
+
+
+      - name: Verificar cache e diferencas reais dos sitemaps
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, xml.etree.ElementTree as ET, hashlib, json, time
+          from urllib.parse import urlsplit
+          def fetch(url, fresh=False):
+              if fresh:
+                  url += ('&' if '?' in url else '?') + 'seo_audit=' + str(int(time.time()))
+              headers={'User-Agent':'RedeProtecao-SEO-Audit/1.0'}
+              if fresh: headers.update({'Cache-Control':'no-cache','Pragma':'no-cache'})
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers=headers), timeout=15) as r:
+                      body=r.read(3000000)
+                      return dict(http=r.status, final=r.geturl(), sha=hashlib.sha256(body).hexdigest(), headers={k:r.headers.get(k) for k in ['Server','Age','Cache-Control','Last-Modified','ETag','Content-Type']}), body
+              except Exception as e: return dict(error=str(e)), b''
+          def paths(body):
+              try: return {urlsplit(n.text).path.rstrip('/') or '/' for n in ET.fromstring(body).iter() if n.tag.split('}')[-1]=='loc' and n.text}
+              except Exception: return None
+          for host in ['www.redestelasdeprotecoes.com.br','redestelasdeprotecoes.com.br']:
+              origin='https://'+host
+              for route in ['/sitemap.xml','/distritos/vila-clementino','/distritos/pinheiros']:
+                  normal, n=fetch(origin+route)
+                  fresh, f=fetch(origin+route,True)
+                  print('CACHE_AUDIT',json.dumps(dict(host=host,route=route,normal=normal,fresh=fresh,same=bool(n and f and n==f),normal_paths=len(paths(n) or []) if route.endswith('.xml') else None,fresh_paths=len(paths(f) or []) if route.endswith('.xml') else None),ensure_ascii=False))
+          PY
