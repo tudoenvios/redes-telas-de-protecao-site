@@ -38,6 +38,9 @@ function check(origin, pages, paths) {
     if(normalize(p.final||"")!==url)errors.push(`${route}: URL final divergente`);
     if(p.body===home?.body||seen.has(p.body))errors.push(`${route}: HTML duplicado`);
     seen.add(p.body);
+    const directives=[...p.body.matchAll(/<meta\b[^>]*>/gi)].filter(m=>/\bname\s*=\s*["'](?:robots|googlebot|bingbot|oai-searchbot|perplexitybot)["']/i.test(m[0])).map(m=>m[0].match(/\bcontent\s*=\s*["']([^"']*)["']/i)?.[1]||"");
+    if(directives.some(v=>/\b(?:noindex|none)\b/i.test(v)))errors.push(`${route}: meta robots impede indexação`);
+    if(/\b(?:noindex|none)\b/i.test(p.robotsHeader||""))errors.push(`${route}: X-Robots-Tag impede indexação ou exige revisão`);
     const canon=[...p.body.matchAll(/<link\b[^>]*>/gi)].filter(m=>/\brel\s*=\s*["']canonical["']/i.test(m[0])).map(m=>m[0].match(/\bhref\s*=\s*["']([^"']+)["']/i)?.[1]);
     if(canon.length!==1||normalize(canon[0]||"")!==url)errors.push(`${route}: canonical inválido`);
     if(!/<h1\b[^>]*>\s*[\s\S]+?<\/h1>/i.test(p.body))errors.push(`${route}: H1 ausente no HTML inicial`);
@@ -67,7 +70,7 @@ function selfTest(check,paths) {
  const json={...good,[p]:{...good[p],body:good[p].body.replace('{"@type":"Service"}','{oops}')}};
  if(!check(origin,json,paths).errors.some(s=>s.includes("JSON-LD inválido")))failed.push("schema");
  if(failed.length)throw new Error("Falhas: "+failed.join(", "));
- return "5 cenários de teste aprovados";
+ return "7 cenários de teste aprovados";
 }
 async function main() {
   if(process.argv[2]==="--self-test"){console.log(selfTest(check,paths));return;}
@@ -77,7 +80,7 @@ async function main() {
   const pages=Object.fromEntries(await Promise.all(routes.map(async route=>{
     try{
       const response=await fetch(origin+route,{headers:{"User-Agent":"RedeProtecao-SEO-Audit/1.0","Cache-Control":"no-cache"},signal:AbortSignal.timeout(15000)});
-      return [route,{status:response.status,final:response.url,body:await response.text()}];
+      return [route,{status:response.status,final:response.url,robotsHeader:response.headers.get("x-robots-tag"),body:await response.text()}];
     }catch(error){console.error(route,String(error));return [route,{status:null,body:""}];}
   })));
   const result=check(origin,pages,paths);
