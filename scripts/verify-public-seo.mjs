@@ -69,6 +69,10 @@ function selfTest(check,paths) {
  if(!check(origin,wrong,paths).errors.some(s=>s.includes("canonical inválido")))failed.push("canonical");
  const json={...good,[p]:{...good[p],body:good[p].body.replace('{"@type":"Service"}','{oops}')}};
  if(!check(origin,json,paths).errors.some(s=>s.includes("JSON-LD inválido")))failed.push("schema");
+ const blocked={...good,[p]:{...good[p],body:good[p].body+'<meta content="noindex, follow" name="googlebot">'}};
+ if(!check(origin,blocked,paths).errors.some(s=>s.includes("meta robots impede")))failed.push("meta noindex");
+ const header={...good,[p]:{...good[p],robotsHeader:"googlebot: noindex"}};
+ if(!check(origin,header,paths).errors.some(s=>s.includes("X-Robots-Tag")))failed.push("header noindex");
  if(failed.length)throw new Error("Falhas: "+failed.join(", "));
  return "7 cenários de teste aprovados";
 }
