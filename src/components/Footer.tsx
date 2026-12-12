@@ -17,11 +17,11 @@ export default function Footer({ onScrollTo }: FooterProps) {
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <span>
-                Rede & <span className="text-sky-400">Proteção®</span>
+                Doutor das Redes
               </span>
             </div>
             <p className="text-xs text-zinc-400 leading-relaxed">
-              Especialistas em segurança residencial com redes de proteção certificadas pela ABNT NBR 16046. Mais de 10 anos preservando a integridade de crianças, adultos e pets em edifícios e residências.
+              Rede & Proteção · Especialistas em segurança residencial com redes de proteção certificadas pela ABNT NBR 16046. Mais de 10 anos preservando a integridade de crianças, adultos e pets em edifícios e residências.
             </p>
             <div className="flex items-center gap-2 text-zinc-300 text-xs pt-1">
               <Award className="w-4 h-4 text-emerald-400" />
