@@ -14,6 +14,7 @@ import CatsApartmentGuidePage from './components/CatsApartmentGuidePage';
 import WarehouseProtectionPage from './components/WarehouseProtectionPage';
 import AntiBirdProtectionPage from './components/AntiBirdProtectionPage';
 import BlogPage from './components/BlogPage';
+import RealEstatePartnershipPage from './components/RealEstatePartnershipPage';
 import { findServiceArea } from './data/serviceAreas';
 import { findServiceTopic } from './data/serviceTopics';
 
@@ -40,6 +41,10 @@ export default function App() {
 
   if (serviceTopic) {
     return <ServiceTopicPage topic={serviceTopic} />;
+  }
+
+  if (pathname === '/parcerias-imobiliarias') {
+    return <RealEstatePartnershipPage />;
   }
 
   if (pathname === '/areas-atendidas') {
