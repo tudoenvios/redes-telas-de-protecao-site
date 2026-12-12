@@ -86,7 +86,7 @@ export default function LocalLandingPage({ area }: { area: ServiceArea }) {
     <main className="min-h-screen bg-zinc-50 text-zinc-900">
       <header className="border-b border-zinc-200 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
-          <a href="/" className="flex items-center gap-2 font-bold text-zinc-900"><ShieldCheck className="h-7 w-7 text-sky-600" />Rede & <span className="text-sky-600">Proteção</span></a>
+          <a href="/" className="flex items-center gap-2 font-bold text-zinc-900"><ShieldCheck className="h-7 w-7 text-sky-600" />Doutor das Redes – <span className="text-sky-600">Rede & Proteção</span></a>
           <a href={`tel:+${CONTACT_INFO.phoneClean}`} className="inline-flex items-center gap-2 text-sm font-semibold text-sky-800"><Phone className="h-4 w-4" /> (11) 97753-4049</a>
         </div>
       </header>
@@ -163,7 +163,7 @@ export default function LocalLandingPage({ area }: { area: ServiceArea }) {
       <section className="bg-sky-50 py-12"><div className="mx-auto max-w-6xl px-4"><h2 className="text-2xl font-bold">Atendimento próximo de {area.name}</h2><p className="mt-2 text-zinc-600">Consulte também as páginas de áreas relacionadas para conhecer nossa cobertura regional.</p><div className="mt-5 flex flex-wrap gap-2">{relatedAreas.map((related) => <a key={related.slug} href={getAreaPath(related)} className="border border-sky-200 bg-white px-4 py-2 font-semibold text-sky-800 hover:border-sky-500">{related.name}</a>)}</div><a href="/areas-atendidas" className="mt-5 inline-block font-bold text-sky-700">Ver todas as áreas atendidas</a></div></section>
 
       <section className="bg-zinc-950 py-14 text-white"><div className="mx-auto max-w-4xl px-4 text-center"><h2 className="text-3xl font-bold">Solicite uma avaliação em {area.name}</h2><p className="mx-auto mt-4 max-w-2xl text-zinc-300">Envie fotos e medidas aproximadas para receber uma orientação inicial sobre sua instalação.</p><a href={whatsappUrl} className="mt-7 inline-flex items-center gap-2 rounded-md bg-emerald-600 px-6 py-3 font-bold text-white hover:bg-emerald-700"><MessageCircle className="h-5 w-5" /> Conversar pelo WhatsApp</a></div></section>
-      <footer className="bg-black px-4 py-8 text-center text-sm text-zinc-400">Rede & Proteção · Atendimento em {location} · Segunda a sábado, 08h às 19h</footer>
+      <footer className="bg-black px-4 py-8 text-center text-sm text-zinc-400">Doutor das Redes – Rede & Proteção · Atendimento em {location} · Segunda a sábado, 08h às 19h</footer>
     </main>
   );
 }
