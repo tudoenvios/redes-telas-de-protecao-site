@@ -97,6 +97,7 @@ export default function Footer({ onScrollTo }: FooterProps) {
                   Orçamento Gratuito Sem Compromisso
                 </button>
               </li>
+                          <li><a href="/parcerias-imobiliarias/" className="hover:text-sky-400 transition-colors">Parcerias para imobiliárias e corretores</a></li>
             </ul>
           </div>
 
