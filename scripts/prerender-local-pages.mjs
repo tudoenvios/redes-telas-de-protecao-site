@@ -361,4 +361,14 @@ for (const page of centralPages) {
   writeFileSync(output, html);
 }
 
+
+renderStaticPage('/parcerias-imobiliarias/', 'Parceria com Imobiliárias e Corretores | Doutor das Redes – Rede & Proteção', 'Parceria para imobiliárias, corretores e administradoras: solicite avaliação de redes de proteção para janelas, sacadas e áreas residenciais em São Paulo, Grande São Paulo e litoral.', 'static-real-estate-partnership-schema', {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': `${root}/parcerias-imobiliarias/#pagina`, url: `${root}/parcerias-imobiliarias/`, name: 'Parceria com Imobiliárias e Corretores | Doutor das Redes – Rede & Proteção', inLanguage: 'pt-BR', about: { '@id': `${root}/#empresa` } },
+    { '@type': 'Service', '@id': `${root}/parcerias-imobiliarias/#servico`, name: 'Avaliação e instalação de redes de proteção para imóveis indicados por imobiliárias', serviceType: 'Redes de proteção para janelas, sacadas e imóveis residenciais', provider: { '@id': `${root}/#empresa` }, areaServed: [{ '@type': 'City', name: 'São Paulo' }, { '@type': 'AdministrativeArea', name: 'Grande São Paulo' }, { '@type': 'Place', name: 'Litoral de São Paulo' }], url: `${root}/parcerias-imobiliarias/` },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${root}/` }, { '@type': 'ListItem', position: 2, name: 'Parcerias imobiliárias', item: `${root}/parcerias-imobiliarias/` }] },
+  ],
+});
+
 console.log(`Generated ${pages.length} local SEO entry pages, ${serviceTopicSlugs.length} service pages, ${guideSlugs.length} guide page, ${blogSlugs.length + 1} blog pages and ${centralPages.length} central page.`);

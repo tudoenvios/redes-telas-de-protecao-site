@@ -60,10 +60,10 @@ export default function Header({ onScrollTo }: HeaderProps) {
               </div>
               <div className="min-w-0">
                 <span className="text-base sm:text-xl font-bold tracking-tight text-zinc-900 block leading-tight whitespace-nowrap">
-                  Rede & <span className="text-sky-600">Proteção®</span>
+                  Doutor das Redes
                 </span>
                 <span className="hidden sm:block text-[10px] uppercase font-semibold tracking-wider text-zinc-500">
-                  Redes & Telas de Proteção
+                  Rede & Proteção
                 </span>
               </div>
             </a>
@@ -101,6 +101,7 @@ export default function Header({ onScrollTo }: HeaderProps) {
             <a href="/blog/" className="text-sm font-medium text-zinc-600 hover:text-sky-700 transition-colors">
               Blog
             </a>
+            <a href="/parcerias-imobiliarias/" className="text-sm font-semibold text-sky-700 hover:text-sky-900 transition-colors">Parcerias imobiliárias</a>
           </nav>
 
           {/* Botões de Ação */}
@@ -163,6 +164,9 @@ export default function Header({ onScrollTo }: HeaderProps) {
           ))}
           <a href="/blog/" className="px-3 py-2 rounded-md text-sm font-medium text-zinc-700 hover:bg-zinc-100">
             Blog
+          </a>
+          <a href="/parcerias-imobiliarias/" className="px-3 py-2 rounded-md text-sm font-semibold text-sky-700 hover:bg-sky-50">
+            Parcerias imobiliárias
           </a>
         </div>
         <div className="pt-3 border-t border-zinc-100 flex flex-col gap-2">
