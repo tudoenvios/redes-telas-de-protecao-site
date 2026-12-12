@@ -60,10 +60,10 @@ export default function Header({ onScrollTo }: HeaderProps) {
               </div>
               <div className="min-w-0">
                 <span className="text-base sm:text-xl font-bold tracking-tight text-zinc-900 block leading-tight whitespace-nowrap">
-                  Rede & <span className="text-sky-600">Proteção®</span>
+                  Doutor das Redes
                 </span>
                 <span className="hidden sm:block text-[10px] uppercase font-semibold tracking-wider text-zinc-500">
-                  Redes & Telas de Proteção
+                  Rede & Proteção
                 </span>
               </div>
             </a>
