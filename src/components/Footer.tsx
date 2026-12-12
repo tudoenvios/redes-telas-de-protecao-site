@@ -173,7 +173,7 @@ export default function Footer({ onScrollTo }: FooterProps) {
         {/* Rodapé inferior */}
         <div className="mt-12 pt-6 border-t border-zinc-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-zinc-500 text-[11px]">
           <div>
-            © {new Date().getFullYear()} Rede & Proteção®. Todos os direitos reservados.
+            © {new Date().getFullYear()} Doutor das Redes – Rede & Proteção. Todos os direitos reservados.
           </div>
           <div className="flex items-center gap-4">
             <span>Polietileno 100% Virgem</span>
