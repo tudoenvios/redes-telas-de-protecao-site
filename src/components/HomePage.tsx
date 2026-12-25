@@ -54,11 +54,15 @@ export default function HomePage() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-emerald-300">Conforto sem insetos</p>
-                <h2 className="text-xl font-bold">Conheça nossas telas mosquiteiras sob medida</h2>
+                <h2 className="text-xl font-bold">Doutor das Telas — telas mosquiteiras para janelas e portas</h2>
+                <p className="mt-1 text-sm text-emerald-100">Conheça nossa marca especializada em kits de tela mosquiteira sob medida, modelos com velcro, de correr, moldura removível e acessórios.</p>
               </div>
-              <a href="/telas-mosquiteiras" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-white px-5 py-3 text-sm font-bold text-emerald-950 hover:bg-emerald-50 transition-colors">
-                Ver modelos de telas mosquiteiras
-              </a>
+              <div className="flex shrink-0 flex-col items-start gap-2 sm:items-end">
+                <a href="https://doutordastelas.com.br/catalogo" className="inline-flex items-center justify-center rounded-lg bg-white px-5 py-3 text-sm font-bold text-emerald-950 hover:bg-emerald-50 transition-colors">
+                  Acessar catálogo Doutor das Telas
+                </a>
+                <a href="/telas-mosquiteiras" className="text-sm font-semibold text-emerald-100 underline underline-offset-4">Conhecer os modelos e serviços</a>
+              </div>
             </div>
           </section>
           <section aria-labelledby="servicos-seo" className="border-b border-zinc-200 bg-white py-12">
