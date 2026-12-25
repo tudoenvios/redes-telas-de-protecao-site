@@ -5,6 +5,7 @@ import Footer from './Footer';
 import FloatingWhatsApp from './FloatingWhatsApp';
 import { ImageProvider } from '../context/ImageContext';
 import { CONTACT_INFO } from '../data/protectionData';
+import { getTopicPath, serviceTopics } from '../data/serviceTopics';
 
 const ApplicationsGrid = lazy(() => import('./ApplicationsGrid'));
 const GalleryShowcase = lazy(() => import('./GalleryShowcase'));
@@ -58,6 +59,26 @@ export default function HomePage() {
               <a href="/telas-mosquiteiras" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-white px-5 py-3 text-sm font-bold text-emerald-950 hover:bg-emerald-50 transition-colors">
                 Ver modelos de telas mosquiteiras
               </a>
+            </div>
+          </section>
+          <section aria-labelledby="servicos-seo" className="border-b border-zinc-200 bg-white py-12">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <h2 id="servicos-seo" className="text-2xl font-bold text-zinc-900 sm:text-3xl">Instalação de redes de proteção por ambiente</h2>
+              <p className="mt-3 max-w-3xl text-zinc-600">Escolha o serviço para conhecer as aplicações, os cuidados antes da instalação e como solicitar orçamento.</p>
+              <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {serviceTopics.map((topic) => (
+                  <li key={topic.slug}>
+                    <a href={getTopicPath(topic)} className="flex h-full items-center justify-between gap-3 rounded-lg border border-zinc-200 bg-zinc-50 px-4 py-4 font-semibold text-sky-800 hover:border-sky-500 hover:bg-sky-50 focus-visible:outline-2 focus-visible:outline-sky-600">
+                      {topic.name}<span aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-sky-800">
+                <a className="underline underline-offset-4" href="/areas-atendidas">Ver regiões e bairros atendidos</a>
+                <a className="underline underline-offset-4" href="/blog/quanto-custa-rede-de-protecao-em-sao-paulo/">Quanto custa instalar rede de proteção?</a>
+                <a className="underline underline-offset-4" href="/blog/quando-trocar-rede-de-protecao/">Quando trocar uma rede de proteção?</a>
+              </div>
             </div>
           </section>
           <div className="defer-render"><DeferredSection><ApplicationsGrid onSelectService={() => scrollToSection('orcamento-gratuito')} /></DeferredSection></div>
