@@ -38,7 +38,7 @@ export default function Hero({ onOpenAdvisor, onOpenWhatsapp }: HeroProps) {
             id="hero-title"
             className="text-3xl sm:text-5xl lg:text-5xl font-bold tracking-tight text-zinc-900 leading-[1.15]"
           >
-            Redes de Proteção para <span className="text-sky-600">Janelas e Sacadas</span> com Segurança Máxima
+            Redes de Proteção em <span className="text-sky-600">São Paulo</span> para Janelas e Sacadas
           </h1>
 
           {/* Descrição clara de autoridade para clientes e motores de busca/IA */}
@@ -46,7 +46,7 @@ export default function Hero({ onOpenAdvisor, onOpenWhatsapp }: HeroProps) {
             id="hero-subtitle"
             className="text-base sm:text-lg text-zinc-600 leading-relaxed max-w-2xl mx-auto"
           >
-            Instalação técnica em edifícios e residências com <strong>Polietileno 100% virgem</strong> de alta densidade. Suporte comprovado de <strong>até 500 kg/m²</strong> de impacto, proteção solar anti-UV e malhas especiais para crianças e gatos.
+            Instalação sob medida para apartamentos, casas e condomínios em São Paulo, Grande São Paulo e litoral paulista. Avaliamos janelas, sacadas e ambientes de crianças e gatos para indicar a rede, a malha e a fixação adequadas.
           </p>
 
           {/* Botões de Ação Principal */}
