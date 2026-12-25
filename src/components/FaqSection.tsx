@@ -31,7 +31,7 @@ export default function FaqSection() {
             Perguntas Frequentes sobre Redes e Telas de Proteção
           </h2>
           <p className="text-sm sm:text-base text-zinc-600">
-            Tudo o que você precisa saber sobre instalação, normas, resistência e garantia para proteger seu imóvel.
+            Consulte dúvidas sobre preços, janelas, sacadas, gatos, crianças, instalação, manutenção e normas de proteção.
           </p>
         </div>
 
@@ -51,7 +51,7 @@ export default function FaqSection() {
           <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
             {[
               { id: 'todas', label: 'Todas as Dúvidas' },
-              { id: 'seguranca', label: 'Segurança & Carga' },
+              { id: 'seguranca', label: 'Segurança & Pets' },
               { id: 'instalacao', label: 'Instalação & Fachada' },
               { id: 'materiais', label: 'Malhas & Materiais' },
               { id: 'orcamento', label: 'Orçamento & Prazos' },
@@ -90,6 +90,8 @@ export default function FaqSection() {
                   <button
                     type="button"
                     onClick={() => toggleAccordion(faq.id)}
+                    aria-expanded={isOpen}
+                    aria-controls={`faq-answer-${faq.id}`}
                     className="w-full flex items-center justify-between p-4 sm:p-5 text-left font-semibold text-zinc-900 text-sm sm:text-base hover:bg-zinc-50 transition-colors cursor-pointer gap-4"
                   >
                     <span>{faq.question}</span>
@@ -100,16 +102,19 @@ export default function FaqSection() {
                     />
                   </button>
 
-                  {isOpen && (
-                    <div className="px-4 sm:px-5 pb-5 pt-1 text-sm text-zinc-600 leading-relaxed border-t border-zinc-100 bg-zinc-50/50">
-                      <p>{faq.answer}</p>
-                    </div>
-                  )}
+                  <div id={`faq-answer-${faq.id}`} hidden={!isOpen} className="px-4 sm:px-5 pb-5 pt-1 text-sm text-zinc-600 leading-relaxed border-t border-zinc-100 bg-zinc-50/50">
+                    <p>{faq.answer}</p>
+                  </div>
                 </div>
               );
             })
           )}
         </div>
+        <nav aria-label="Guias relacionados" className="mx-auto mt-8 flex max-w-3xl flex-wrap gap-3">
+          <a className="rounded-full bg-sky-100 px-4 py-2 font-semibold text-sky-900 underline" href="/rede-de-protecao">Guia de rede de proteção</a>
+          <a className="rounded-full bg-sky-100 px-4 py-2 font-semibold text-sky-900 underline" href="/blog/quanto-custa-rede-de-protecao-em-sao-paulo/">Guia de preços e orçamento</a>
+          <a className="rounded-full bg-sky-100 px-4 py-2 font-semibold text-sky-900 underline" href="https://doutordastelas.com.br/guia#duvidas">Dúvidas sobre telas mosquiteiras</a>
+        </nav>
       </div>
     </section>
   );
