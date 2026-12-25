@@ -318,6 +318,18 @@ export default function MosquitoScreensPage() {
           </div>
         </section>
 
+        <section aria-labelledby="doutor-das-telas" className="border-y border-emerald-200 bg-emerald-50 py-10">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 id="doutor-das-telas" className="text-2xl font-bold text-zinc-900">Quer montar sua tela mosquiteira em casa?</h2>
+            <p className="mt-3 max-w-3xl text-zinc-700">A Doutor das Telas é nossa marca especializada em kits de tela mosquiteira, guias de medição e acessórios para montagem. Consulte a opção compatível com a sua janela e as condições de compra no catálogo oficial.</p>
+            <div className="mt-5 flex flex-wrap items-center gap-4">
+              <a href="https://doutordastelas.com.br/catalogo" className="inline-flex min-h-11 items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 font-bold text-white hover:bg-emerald-800">Ver catálogo de telas mosquiteiras</a>
+              <a href="https://doutordastelas.com.br/moldura" className="font-semibold text-emerald-900 underline underline-offset-4">Tela com moldura removível</a>
+            </div>
+            <p className="mt-4 text-sm text-zinc-700">Tela mosquiteira reduz a entrada de insetos e não substitui redes de proteção contra quedas. Para janelas e sacadas de apartamentos, conheça nossos <a href="/rede-de-protecao" className="font-semibold text-emerald-900 underline underline-offset-4">serviços de redes de proteção</a>.</p>
+          </div>
+        </section>
+
         <section id="comprar-online" className="py-16 lg:py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
