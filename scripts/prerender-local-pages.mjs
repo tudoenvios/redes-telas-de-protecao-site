@@ -171,13 +171,13 @@ const escapeHtml = (value) => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;
 
 const topicNames = {
   'rede-de-protecao-para-janelas': 'Rede de proteção para janelas em São Paulo',
-  'rede-de-protecao-para-sacadas': 'Rede de proteção para sacadas e varandas',
-  'rede-de-protecao-para-gatos': 'Rede de proteção para gatos em apartamentos',
-  'rede-de-protecao-para-criancas': 'Rede de proteção para crianças em janelas e sacadas',
-  'rede-de-protecao-para-piscinas': 'Rede de proteção para piscinas residenciais',
-  'rede-de-protecao-para-escadas': 'Rede de proteção para escadas e mezaninos',
+  'rede-de-protecao-para-sacadas': 'Rede de proteção para sacadas em São Paulo',
+  'rede-de-protecao-para-gatos': 'Tela de proteção para gatos em São Paulo',
+  'rede-de-protecao-para-criancas': 'Rede de proteção para crianças em São Paulo',
+  'rede-de-protecao-para-piscinas': 'Rede de proteção para piscinas em São Paulo',
+  'rede-de-protecao-para-escadas': 'Rede de proteção para escadas e mezaninos em São Paulo',
   'rede-de-protecao-para-galpoes': 'Rede de proteção para galpões, depósitos e áreas industriais',
-  'rede-de-protecao-para-beach-tennis': 'Rede de proteção para quadra de beach tennis',
+  'rede-de-protecao-para-beach-tennis': 'Rede para quadras de beach tennis em São Paulo',
   'rede-anti-passaro': 'Rede anti-pássaro sob medida',
 };
 
