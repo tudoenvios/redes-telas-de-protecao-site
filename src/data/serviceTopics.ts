@@ -27,7 +27,7 @@ export const serviceTopics: ServiceTopic[] = [
     ],
   },
   {
-    slug: 'rede-de-protecao-para-sacadas', name: 'Rede de proteção para sacadas e varandas', shortName: 'Sacadas', title: 'Rede de proteção para sacadas e varandas',
+    slug: 'rede-de-protecao-para-sacadas', name: 'Rede de proteção para sacadas e varandas', shortName: 'Sacadas', title: 'Rede de proteção para sacadas em São Paulo',
     description: 'Instalação de rede de proteção para sacadas, varandas e apartamentos, com solução sob medida e orientação para condomínios.',
     intro: 'Sacadas e varandas precisam de uma solução que considere altura, fachada, guarda-corpo, envidraçamento e regras do condomínio.',
     image: '/images/sacada-rede-branca.jpg', imageAlt: 'Sacada de apartamento com rede de proteção instalada',
@@ -40,7 +40,7 @@ export const serviceTopics: ServiceTopic[] = [
     ],
   },
   {
-    slug: 'rede-de-protecao-para-gatos', name: 'Rede de proteção para gatos e pets', shortName: 'Gatos e pets', title: 'Rede de proteção para gatos em apartamentos',
+    slug: 'rede-de-protecao-para-gatos', name: 'Rede de proteção para gatos e pets', shortName: 'Gatos e pets', title: 'Tela de proteção para gatos em São Paulo',
     description: 'Proteção para gatos em janelas, sacadas e rotas de fuga, com avaliação de malha, ambiente e comportamento do pet.',
     intro: 'Gatos exploram peitoris, vãos estreitos e pontos altos. A avaliação deve observar não só janelas e sacadas, mas todas as possíveis rotas de fuga.',
     image: '/images/sacada-gato.jpg', imageAlt: 'Gato em sacada protegida com rede',
@@ -53,7 +53,7 @@ export const serviceTopics: ServiceTopic[] = [
     ],
   },
   {
-    slug: 'rede-de-protecao-para-criancas', name: 'Rede de proteção para crianças', shortName: 'Crianças', title: 'Rede de proteção para crianças em janelas e sacadas',
+    slug: 'rede-de-protecao-para-criancas', name: 'Rede de proteção para crianças', shortName: 'Crianças', title: 'Rede de proteção para crianças em São Paulo',
     description: 'Redes de proteção para famílias com crianças, aplicadas em janelas, sacadas, escadas e outros pontos de risco da residência.',
     intro: 'A proteção infantil precisa considerar todos os ambientes acessíveis, inclusive móveis próximos a janelas, escadas, mezaninos e áreas de lazer.',
     image: '/images/sacada-crianca.jpg', imageAlt: 'Criança em ambiente com sacada protegida por rede',
@@ -66,7 +66,7 @@ export const serviceTopics: ServiceTopic[] = [
     ],
   },
   {
-    slug: 'rede-de-protecao-para-piscinas', name: 'Rede de proteção para piscinas', shortName: 'Piscinas', title: 'Rede de proteção para piscinas residenciais',
+    slug: 'rede-de-protecao-para-piscinas', name: 'Rede de proteção para piscinas', shortName: 'Piscinas', title: 'Rede de proteção para piscinas em São Paulo',
     description: 'Proteção para piscinas residenciais, com medição do perímetro, avaliação dos pontos de fixação e orientação de uso.',
     intro: 'A proteção da piscina deve ser dimensionada para o formato da área, circulação ao redor, pontos de ancoragem e rotina de abertura e fechamento.',
     image: '/images/piscina-rede-protecao.jpg', imageAlt: 'Piscina residencial coberta com rede de proteção',
@@ -79,7 +79,7 @@ export const serviceTopics: ServiceTopic[] = [
     ],
   },
   {
-    slug: 'rede-de-protecao-para-escadas', name: 'Rede de proteção para escadas e mezaninos', shortName: 'Escadas', title: 'Rede de proteção para escadas e mezaninos',
+    slug: 'rede-de-protecao-para-escadas', name: 'Rede de proteção para escadas e mezaninos', shortName: 'Escadas', title: 'Rede de proteção para escadas e mezaninos em São Paulo',
     description: 'Fechamento de vãos em escadas, mezaninos e guarda-corpos com avaliação técnica e instalação sob medida.',
     intro: 'Escadas e mezaninos possuem geometrias variadas. A solução precisa acompanhar corrimãos, guarda-corpos, lajes e pontos de passagem sem criar novos obstáculos.',
     image: '/images/escada-protegida.jpg', imageAlt: 'Escada interna protegida com rede sob medida',
@@ -106,7 +106,7 @@ export const serviceTopics: ServiceTopic[] = [
     ],
   },
   {
-    slug: 'rede-de-protecao-para-beach-tennis', name: 'Rede de proteção para quadra de beach tennis', shortName: 'Beach tennis', title: 'Rede de proteção para quadra de beach tennis',
+    slug: 'rede-de-protecao-para-beach-tennis', name: 'Rede de proteção para quadra de beach tennis', shortName: 'Beach tennis', title: 'Rede para quadras de beach tennis em São Paulo',
     description: 'Rede de proteção para quadras de beach tennis, áreas esportivas e laterais de contenção, com avaliação de altura, perímetro e pontos de fixação.',
     intro: 'Quadras de beach tennis precisam de redes resistentes nas laterais e fundos para conter bolas, organizar a circulação e proteger áreas próximas sem prejudicar o uso da quadra.',
     image: '/images/rede-beach-tennis.png', imageAlt: 'Bola de beach tennis vista através de uma rede de proteção',
