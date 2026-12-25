@@ -14,7 +14,7 @@ export default function Hero({ onOpenAdvisor, onOpenWhatsapp }: HeroProps) {
       <div 
         className="absolute inset-0 opacity-[0.035] pointer-events-none"
         style={{
-          backgroundImage: `radial-gradient(#0284c7 1px, transparent 1px)`,
+          backgroundImage: `radial-gradient(#80bc00 1px, transparent 1px)`,
           backgroundSize: '24px 24px'
         }}
       />

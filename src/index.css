@@ -4,3 +4,83 @@
   content-visibility: auto;
   contain-intrinsic-size: auto 900px;
 }
+
+/* Identidade compartilhada com Doutor das Telas.
+   Verde institucional #80BC00; textos em tons acessíveis sobre fundo claro.
+   Os nomes das classes existentes preservam os componentes e a estrutura SEO. */
+@theme {
+  --color-sky-50: #f6faeb;
+  --color-sky-100: #eaf4d4;
+  --color-sky-200: #d1e7a5;
+  --color-sky-300: #b5d66c;
+  --color-sky-400: #99c83c;
+  --color-sky-500: #80bc00;
+  --color-sky-600: #517800;
+  --color-sky-700: #426300;
+  --color-sky-800: #304b08;
+  --color-sky-900: #1c2b0e;
+  --color-sky-950: #11150e;
+  --color-emerald-50: #f6faeb;
+  --color-emerald-100: #eaf4d4;
+  --color-emerald-200: #d1e7a5;
+  --color-emerald-300: #b5d66c;
+  --color-emerald-400: #99c83c;
+  --color-emerald-500: #80bc00;
+  --color-emerald-600: #517800;
+  --color-emerald-700: #426300;
+  --color-emerald-800: #304b08;
+  --color-emerald-900: #1c2b0e;
+  --color-emerald-950: #11150e;
+}
+
+:root {
+  --brand-green: #80bc00;
+  --brand-green-hover: #70a500;
+  --brand-ink: #000;
+}
+
+/* Acabamento da marca: botões arredondados e texto preto sobre verde-lima,
+   em vez de texto branco de baixo contraste. */
+:is(.bg-sky-500, .bg-sky-600, .bg-emerald-500, .bg-emerald-600, .bg-emerald-700,
+    [class~="bg-emerald-600/90"]) {
+  background-color: var(--brand-green);
+  color: var(--brand-ink);
+}
+:is(.bg-sky-500, .bg-sky-600, .bg-emerald-500, .bg-emerald-600, .bg-emerald-700)
+  :is(.text-sky-100, .text-white) {
+  color: var(--brand-ink);
+}
+:is(a, button):is(.bg-sky-500, .bg-sky-600, .bg-emerald-500, .bg-emerald-600, .bg-emerald-700) {
+  border-radius: 999px;
+  font-weight: 700;
+}
+:is(a, button):is(.bg-sky-500, .bg-sky-600, .bg-emerald-500, .bg-emerald-600, .bg-emerald-700):hover {
+  background-color: var(--brand-green-hover);
+  color: var(--brand-ink);
+}
+:is(.bg-sky-600, .bg-emerald-500, .bg-emerald-600) svg.fill-white {
+  fill: var(--brand-ink);
+  color: var(--brand-green);
+}
+
+/* WhatsApp flutuante no verde oficial usado também no Doutor das Telas. */
+#floating-whatsapp-btn, #floating-whatsapp-btn:hover {
+  background-color: #25d366;
+  color: #000;
+}
+#floating-whatsapp-btn svg.fill-white {
+  fill: #000;
+  color: #25d366;
+}
+
+/* Aqui o botão secundário de telefone segue o contorno arredondado da referência. */
+#header-phone-btn {
+  border-radius: 999px;
+  border-color: #5a5a5a;
+  background: #fff;
+  color: var(--brand-ink);
+}
+:is(a, button):focus-visible {
+  outline: 2px solid #517800;
+  outline-offset: 3px;
+}
