@@ -100,53 +100,245 @@ export const TECHNICAL_COMPARISON: TechnicalFeature[] = [
 
 export const FAQ_DATA: FaqItem[] = [
   {
-    id: 'faq-1',
-    question: 'Quanto tempo dura uma rede de proteção para janelas e sacadas?',
-    answer: 'A vida útil média de uma rede de proteção de polietileno virgem de alta qualidade com tratamento anti-UV é de 5 a 8 anos. No entanto, de acordo com as recomendações de segurança da norma ABNT NBR 16046, a troca preventiva é indicada a cada 5 anos, ou antes caso sofra algum impacto forte ou corte acidental.',
-    category: 'seguranca',
+    "id": "faq-1",
+    "question": "Quanto tempo dura uma rede de proteção para janelas e sacadas?",
+    "answer": "A durabilidade varia com o material, exposição ao sol, uso e condições de instalação. Siga o prazo e as orientações do fabricante; solicite inspeção se houver corte, deformação, impacto ou alteração na fixação.",
+    "category": "seguranca"
   },
   {
-    id: 'faq-2',
-    question: 'A rede de proteção aguenta o peso de uma pessoa adulta?',
-    answer: 'Sim! As redes certificadas suportam até 500 kg por metro quadrado de pressão e impacto. Elas são dimensionadas para conter uma queda acidental tanto de bebês e crianças quanto de adultos e animais de grande porte.',
-    category: 'seguranca',
+    "id": "faq-2",
+    "question": "A rede de proteção aguenta o peso de uma pessoa adulta?",
+    "answer": "Redes de proteção são barreiras preventivas, não equipamentos para se apoiar, escalar ou reter a queda de um adulto. A resistência depende do sistema e dos ensaios documentados; não faça testes com o corpo ou objetos.",
+    "category": "seguranca"
   },
   {
-    id: 'faq-3',
-    question: 'Qual a diferença entre a malha 5x5 cm e 3x3 cm?',
-    answer: 'A malha 5x5 cm é o formato clássico padrão para proteção de crianças a partir de recém-nascidos e cães. A malha 3x3 cm possui os losangos mais fechados, sendo a escolha obrigatória para quem tem gatos de qualquer idade ou filhotes de cães pequenos, impedindo que o animal tente colocar a cabeça para fora.',
-    category: 'materiais',
+    "id": "faq-3",
+    "question": "Qual a diferença entre a malha 5x5 cm e 3x3 cm?",
+    "answer": "Os nomes indicam a dimensão nominal da abertura. Uma malha menor limita a passagem de objetos e animais menores, mas a escolha precisa considerar o ambiente, a estrutura e o usuário.",
+    "category": "materiais"
   },
   {
-    id: 'faq-4',
-    question: 'É permitida a instalação de redes em condomínios sem alterar a fachada?',
-    answer: 'Sim, a instalação de redes de proteção transparentes (cristal) ou brancas e pretas é considerada item essencial de segurança humana e de animais domésticos pela jurisprudência brasileira e pelos tribunais, não configurando alteração indevida de fachada. A maioria das convenções condominiais aceita as cores branca ou preta.',
-    category: 'instalacao',
+    "id": "faq-4",
+    "question": "É permitida rede de proteção em condomínio?",
+    "answer": "Consulte as regras de fachada e instalação do seu condomínio e informe a finalidade de segurança. A situação concreta pode exigir avaliação técnica e administrativa.",
+    "category": "instalacao"
   },
   {
-    id: 'faq-5',
-    question: 'Como é feita a instalação em sacada com cortina de vidro (envidraçamento retrátil)?',
-    answer: 'Para sacadas envidraçadas, a rede é instalada utilizando perfis de alumínio reforçados que correm na linha dos vidros. Isso permite que você abra todas as folhas de vidro normalmente mantendo a sacada 100% protegida pela rede.',
-    category: 'instalacao',
+    "id": "faq-5",
+    "question": "É possível colocar rede em sacada com cortina de vidro?",
+    "answer": "Muitas sacadas permitem uma solução compatível, mas o movimento dos vidros, os pontos de fixação e a estrutura precisam ser avaliados. Evite bloquear o funcionamento ou criar frestas.",
+    "category": "instalacao"
   },
   {
-    id: 'faq-6',
-    question: 'A fixação dos ganchos pode causar infiltração na parede ou fachada?',
-    answer: 'Não, quando instalada por profissionais técnicos capacitados. Utilizamos buchas especiais com anel/colar de vedação e, quando necessário, vedação complementar com silicone PU neutro no orifício, garantindo estanqueidade total contra chuva.',
-    category: 'instalacao',
+    "id": "faq-6",
+    "question": "A fixação dos ganchos pode causar infiltração?",
+    "answer": "Perfurações em áreas expostas exigem avaliação da estrutura e do acabamento, inclusive impermeabilização. Solicite planejamento da instalação e das medidas de vedação adequadas, sem promessa de estanqueidade absoluta.",
+    "category": "instalacao"
   },
   {
-    id: 'faq-7',
-    question: 'Como calcular o orçamento aproximado por metro quadrado (m²)?',
-    answer: 'O cálculo é feito multiplicando a largura pela altura de cada vão (janela ou sacada). Em sacadas, mede-se o perímetro aberto total multiplicado pela altura do guarda-corpo até o teto. Utilize nossa calculadora online abaixo para obter uma estimativa e enviar diretamente para nosso WhatsApp.',
-    category: 'orcamento',
+    "id": "faq-7",
+    "question": "Como calcular o orçamento aproximado por metro quadrado?",
+    "answer": "Para vãos retangulares, multiplique largura por altura e some as áreas individuais. A metragem final, recortes e materiais serão confirmados na avaliação.",
+    "category": "orcamento"
   },
   {
-    id: 'faq-8',
-    question: 'Os técnicos são certificados para trabalho em altura (NR-35)?',
-    answer: 'Sim, todos os instaladores da nossa equipe possuem treinamento e certificação obrigatória NR-35 do Ministério do Trabalho para execução de serviços em altura com equipamentos de proteção individual (EPIs), mosquetões e linhas de vida.',
-    category: 'seguranca',
+    "id": "faq-8",
+    "question": "Os técnicos precisam estar preparados para trabalho em altura?",
+    "answer": "Quando o serviço se enquadra em trabalho em altura, exige planejamento e medidas de segurança adequadas às regras aplicáveis. Solicite confirmação de treinamento e documentação antes de contratar.",
+    "category": "seguranca"
   },
+  {
+    "id": "faq-9",
+    "question": "Rede de proteção substitui a supervisão de crianças?",
+    "answer": "Não. Ela integra a prevenção de quedas. Mantenha supervisão, limite o acesso às aberturas, afaste móveis que facilitem escalada e faça inspeções periódicas.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-10",
+    "question": "Qual a melhor rede de proteção para gatos?",
+    "answer": "O tamanho e comportamento do gato, a abertura da malha, os pontos de acesso e as condições de fixação determinam a escolha. Informe se é filhote, se morde ou arranha e peça avaliação.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-11",
+    "question": "Qual rede de proteção escolher para filhotes de gato?",
+    "answer": "Um animal pequeno exige atenção a aberturas reduzidas, frestas e rotas de fuga. Uma malha menor pode ser indicada, conforme a avaliação do vão e do animal.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-12",
+    "question": "Rede de proteção para cachorro pode ser diferente da de gato?",
+    "answer": "Sim. Porte, comportamento, local e finalidade são diferentes. Informe se o cão tem acesso a janelas, sacadas, escadas ou quintal antes de escolher.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-13",
+    "question": "É possível instalar rede de proteção para piscina?",
+    "answer": "Existem soluções de isolamento e proteção de áreas de piscina, mas devem ser avaliadas conforme a finalidade. Não presuma que qualquer rede serve como cobertura de segurança; supervisão e barreiras adequadas continuam essenciais.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-14",
+    "question": "Como saber se é preciso trocar uma rede de proteção?",
+    "answer": "Peça avaliação se houver fios rompidos, folga, ressecamento, nós alterados, fixadores soltos, impacto ou reforma. O prazo de troca depende da documentação do sistema instalado.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-15",
+    "question": "Rede de proteção para apartamento reduz risco de queda de objetos?",
+    "answer": "A barreira pode ajudar a limitar a passagem de objetos maiores que suas aberturas, mas não é uma garantia contra todos os objetos. Retire vasos e itens soltos de locais expostos.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-16",
+    "question": "O que é a norma ABNT NBR 16046?",
+    "answer": "É a referência brasileira para redes de proteção para edificações. Consulte a edição aplicável e solicite comprovação de atendimento aos requisitos do produto e do sistema de instalação.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-17",
+    "question": "Tela mosquiteira serve como rede de segurança?",
+    "answer": "Não. A tela mosquiteira é destinada a reduzir a entrada de insetos, não a prevenir quedas. Para crianças e gatos, avalie uma rede de proteção apropriada ao risco.",
+    "category": "seguranca"
+  },
+  {
+    "id": "faq-18",
+    "question": "Qual material é usado nas redes de proteção?",
+    "answer": "Há sistemas produzidos com polímeros e tratamentos diferentes. Solicite a especificação da rede, do cordão, dos fixadores e orientações de conservação para o ambiente de uso.",
+    "category": "materiais"
+  },
+  {
+    "id": "faq-19",
+    "question": "Rede de proteção branca ou preta: qual escolher?",
+    "answer": "Compare o contraste visual com o ambiente, a disponibilidade e as orientações do condomínio. A cor por si só não comprova resistência ou segurança.",
+    "category": "materiais"
+  },
+  {
+    "id": "faq-20",
+    "question": "Rede de proteção para sacada interfere na vista?",
+    "answer": "O efeito depende da cor, da malha, da iluminação e do contraste com o fundo. Solicite fotos de aplicações semelhantes e compare com as exigências de fachada.",
+    "category": "materiais"
+  },
+  {
+    "id": "faq-21",
+    "question": "Qual malha é indicada para evitar entrada de pombos?",
+    "answer": "A abertura e os acessos das aves precisam ser avaliados em conjunto. Soluções antipássaro devem evitar aprisionamento e ter fixação compatível com o local.",
+    "category": "materiais"
+  },
+  {
+    "id": "faq-22",
+    "question": "Posso reutilizar cordas e ganchos de uma rede antiga?",
+    "answer": "Não presuma que os componentes antigos continuam apropriados. A equipe deve avaliar desgaste, corrosão, fixação e compatibilidade antes de reutilizar qualquer peça.",
+    "category": "materiais"
+  },
+  {
+    "id": "faq-23",
+    "question": "Como limpar rede de proteção?",
+    "answer": "Siga as instruções de conservação do fabricante, sem puxar ou forçar a malha. Evite produtos químicos não autorizados e não acesse a abertura de um modo que crie risco de queda.",
+    "category": "materiais"
+  },
+  {
+    "id": "faq-24",
+    "question": "Posso instalar rede de proteção em janela de apartamento?",
+    "answer": "Sim, quando os pontos de fixação e a abertura permitem solução adequada. Informe tipo de janela, dimensões, andar, estado da parede e regras do condomínio.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-25",
+    "question": "Como funciona a instalação de rede de proteção em sacada?",
+    "answer": "A equipe avalia o vão, a estrutura, guarda-corpo, acessos, interferências e finalidade para especificar o sistema. Não improvise a fixação nem trabalhe em altura sem profissional qualificado.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-26",
+    "question": "Como instalar rede em janela maxim-ar ou basculante?",
+    "answer": "O sistema deve considerar o sentido de abertura, fecho, acesso para limpeza e pontos estruturais. A avaliação profissional é indispensável para não criar interferências.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-27",
+    "question": "Pode furar a fachada para instalar a rede?",
+    "answer": "Depende da estrutura, das regras do condomínio e do projeto. Informe-se com o responsável antes da instalação e solicite avaliação técnica dos pontos de ancoragem.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-28",
+    "question": "Posso instalar rede de proteção em apartamento alugado?",
+    "answer": "Combine a intervenção com o proprietário ou a administradora e confira as orientações do condomínio antes de perfurar ou alterar acabamentos.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-29",
+    "question": "Rede de proteção pode ser removida durante uma reforma?",
+    "answer": "Sim, mas a proteção precisa ser restabelecida com sistema avaliado antes de reutilizar o vão. Bloqueie o acesso à abertura enquanto estiver sem proteção.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-30",
+    "question": "Tem rede de proteção para escadas e mezaninos?",
+    "answer": "Sim, há soluções para diferentes aberturas. A avaliação precisa respeitar o guarda-corpo existente, a finalidade de prevenção e os pontos de fixação.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-31",
+    "question": "Como proteger quadra de beach tennis com rede?",
+    "answer": "Informe as dimensões da quadra, a altura de fechamento, se precisa de cobertura e a finalidade de contenção de bolas. A definição do sistema depende da estrutura e da avaliação do projeto.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-32",
+    "question": "É possível instalar rede de proteção em galpão ou indústria?",
+    "answer": "O uso industrial exige avaliação da finalidade, do ambiente e das estruturas. Redes residenciais não devem ser usadas automaticamente para proteção coletiva ou retenção de quedas em trabalho.",
+    "category": "instalacao"
+  },
+  {
+    "id": "faq-33",
+    "question": "Quanto custa instalar rede de proteção para janelas?",
+    "answer": "O valor varia com quantidade e dimensões dos vãos, malha, acesso, estrutura e instalação. Envie fotos e medidas para orçamento individual.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-34",
+    "question": "Quanto custa o metro quadrado de rede de proteção?",
+    "answer": "A metragem é um dos fatores do orçamento. Fixadores, cordões, tipo de serviço e dificuldade de acesso também influenciam o total; o valor do rolo de rede não é igual ao serviço instalado.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-35",
+    "question": "Quanto custa colocar rede de proteção em um apartamento completo?",
+    "answer": "Informe todas as janelas, sacadas e demais aberturas, suas medidas e o andar. Uma cotação completa considera o conjunto de materiais, fixações e mão de obra.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-36",
+    "question": "Quanto custa rede de proteção para sacada?",
+    "answer": "O preço depende de medidas, quantidade de lados, altura, guarda-corpo, envidraçamento e acesso. Envie uma foto geral do ambiente e as medidas aproximadas.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-37",
+    "question": "Quanto tempo leva para instalar rede de proteção?",
+    "answer": "Depende da quantidade de vãos, acessibilidade, estrutura e complexidade. Confirme a previsão durante o agendamento.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-38",
+    "question": "Como funciona a garantia de rede de proteção?",
+    "answer": "Solicite por escrito o prazo aplicável ao material e ao serviço, os cuidados, exclusões e o procedimento de atendimento. A garantia não substitui inspeções ou manutenção.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-39",
+    "question": "Onde instalar rede de proteção em São Paulo?",
+    "answer": "Informe seu bairro ou CEP para confirmar a cobertura e disponibilidade de atendimento. A Rede & Proteção atende São Paulo e consulta localidades da Grande São Paulo e litoral paulista.",
+    "category": "orcamento"
+  },
+  {
+    "id": "faq-40",
+    "question": "Quais informações enviar para o orçamento pelo WhatsApp?",
+    "answer": "Informe bairro ou CEP, tipo de abertura, largura e altura aproximadas, quantidade de vãos, presença de crianças ou pets e fotos feitas de um local seguro.",
+    "category": "orcamento"
+  }
 ];
 
 export const CONTACT_INFO = {
